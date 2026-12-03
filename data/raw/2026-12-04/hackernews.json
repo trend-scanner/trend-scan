@@ -1,0 +1,3560 @@
+{
+  "source": "hackernews",
+  "run_date": "2026-12-04",
+  "snapshot_at": "2026-12-04T05:56:51.759096+09:00",
+  "items": [
+    {
+      "item_id": "50740554",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "author": "thomasm6m6",
+      "points": 455,
+      "comments": 421,
+      "created_at": "2026-12-03T03:58:00Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50750642",
+      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+      "author": "cdrnsf",
+      "points": 67,
+      "comments": 69,
+      "created_at": "2026-12-03T18:54:06Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50743541",
+      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+      "author": "vrganj",
+      "points": 42,
+      "comments": 0,
+      "created_at": "2026-12-03T10:20:19Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50746648",
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "author": "variety8675",
+      "points": 38,
+      "comments": 15,
+      "created_at": "2026-12-03T14:56:10Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50750293",
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "author": "leumon",
+      "points": 29,
+      "comments": 5,
+      "created_at": "2026-12-03T18:30:20Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50749041",
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "author": "ssalbdivad",
+      "points": 19,
+      "comments": 1,
+      "created_at": "2026-12-03T17:15:40Z",
+      "matched_queries": [
+        "agents",
+        "startup"
+      ],
+      "tags": [
+        "agents",
+        "content-marketing",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750600",
+      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
+      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
+      "author": "jp_rider",
+      "points": 15,
+      "comments": 5,
+      "created_at": "2026-12-03T18:50:51Z",
+      "matched_queries": [
+        "AI",
+        "startup"
+      ],
+      "tags": [
+        "ai",
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50747021",
+      "title": "Jensen Huang hearing LIVE: Nvidia CEO testifies before the Senate [video]",
+      "url": "https://www.youtube.com/watch?v=d-jQsrSTNhY",
+      "author": "mgh2",
+      "points": 14,
+      "comments": 1,
+      "created_at": "2026-12-03T15:16:47Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "semiconductor",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50740617",
+      "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
+      "url": "https://www.reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02/",
+      "author": "usernomdeguerre",
+      "points": 14,
+      "comments": 1,
+      "created_at": "2026-12-03T04:06:08Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50740092",
+      "title": "Google delaying to share Android kernel code under GPLv2",
+      "url": "https://grapheneos.social/@GrapheneOS/117718998797502202",
+      "author": "drewfax",
+      "points": 14,
+      "comments": 0,
+      "created_at": "2026-12-03T02:52:19Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50748593",
+      "title": "ICE Plans to Monitor \"All Social Media Activities\" in \"Real-Time\"",
+      "url": "https://newrepublic.com/post/218487/ice-monitor-social-media-activities-real-time",
+      "author": "ColinWright",
+      "points": 13,
+      "comments": 1,
+      "created_at": "2026-12-03T16:49:06Z",
+      "matched_queries": [
+        "social media"
+      ],
+      "tags": [
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50747906",
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "author": "parterburn",
+      "points": 11,
+      "comments": 4,
+      "created_at": "2026-12-03T16:07:38Z",
+      "matched_queries": [
+        "Claude",
+        "LLM"
+      ],
+      "tags": [
+        "ai",
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50751895",
+      "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+      "url": "https://github.com/veniallc/cell-llm",
+      "author": "veniallc",
+      "points": 10,
+      "comments": 2,
+      "created_at": "2026-12-03T20:25:15Z",
+      "matched_queries": [
+        "LLM",
+        "GitHub"
+      ],
+      "tags": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50747123",
+      "title": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+      "url": "https://ourcommonknowledge.com",
+      "author": "leot",
+      "points": 9,
+      "comments": 1,
+      "created_at": "2026-12-03T15:23:10Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50741119",
+      "title": "Sans AI – A Font that can't be read by AI",
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "author": "jawheaton",
+      "points": 8,
+      "comments": 5,
+      "created_at": "2026-12-03T05:28:12Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "ai",
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50746788",
+      "title": "Apple's lawsuit against OpenAI reads like a corporate espionage thriller",
+      "url": "https://techhub.social/@chrisinoakland/117714219525490156",
+      "author": "ndr42",
+      "points": 8,
+      "comments": 3,
+      "created_at": "2026-12-03T15:04:00Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50739938",
+      "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
+      "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/",
+      "author": "rmason",
+      "points": 8,
+      "comments": 0,
+      "created_at": "2026-12-03T02:31:57Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "geopolitics",
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50738106",
+      "title": "Trump's Obsession with Renaming AI",
+      "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-name-change-obsession-super-intelligence/689617/",
+      "author": "monk_grilla",
+      "points": 7,
+      "comments": 3,
+      "created_at": "2026-12-02T23:25:57Z",
+      "matched_queries": [
+        "newsletter"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50747664",
+      "title": "Sans AI is a font to use on websites that AI crawlers can't read",
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "author": "ohjeez",
+      "points": 7,
+      "comments": 2,
+      "created_at": "2026-12-03T15:54:10Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "ai",
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50751730",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "author": "ectospheno",
+      "points": 7,
+      "comments": 0,
+      "created_at": "2026-12-03T20:12:29Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50750281",
+      "title": "Ask HN: Why Aren't You Vibecoding?",
+      "url": "https://news.ycombinator.com/item?id=50750281",
+      "author": "pancakeguy",
+      "points": 6,
+      "comments": 23,
+      "created_at": "2026-12-03T18:29:15Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50748968",
+      "title": "'No longer a drill': OpenAI, Anthropic and Microsoft call for urgent switch",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "author": "matanyall",
+      "points": 6,
+      "comments": 3,
+      "created_at": "2026-12-03T17:10:57Z",
+      "matched_queries": [
+        "OpenAI",
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50744857",
+      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "author": "helsinkiandrew",
+      "points": 6,
+      "comments": 3,
+      "created_at": "2026-12-03T12:49:59Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50744390",
+      "title": "Google Maps vector logo is 4,303,109 bytes",
+      "url": "https://www.gstatic.com/images/branding/productlogos/maps_2025/v1/192px.svg",
+      "author": "bwblabs",
+      "points": 6,
+      "comments": 1,
+      "created_at": "2026-12-03T12:01:01Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50751756",
+      "title": "My Frontier, Not Yours",
+      "url": "https://sutro.sh/blog/my-frontier-not-yours",
+      "author": "sethkim",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-03T20:14:36Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "content-marketing",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50749334",
+      "title": "MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "author": "dvaplima",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-03T17:31:00Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50752017",
+      "title": "Ask HN: What are you using for an IDE these days?",
+      "url": "https://news.ycombinator.com/item?id=50752017",
+      "author": "jaredwiener",
+      "points": 5,
+      "comments": 4,
+      "created_at": "2026-12-03T20:34:03Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50737443",
+      "title": "OpenAI Foundation holds $167B in assets, now the largest US public charity",
+      "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "author": "dvaplima",
+      "points": 5,
+      "comments": 2,
+      "created_at": "2026-12-02T22:33:19Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50742859",
+      "title": "AI malfunctions when asked to repeat the letter \"A\" 100 times [video]",
+      "url": "https://www.youtube.com/shorts/Trtm1QRCYRI",
+      "author": "nvmdbljstm",
+      "points": 5,
+      "comments": 1,
+      "created_at": "2026-12-03T09:02:46Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50743828",
+      "title": "A Review of 'Ten Arguments for Deleting Your Social Media Accounts Right Now'",
+      "url": "https://riddle.press/jaron-lanier-saw-it-all-coming/",
+      "author": "Bluestein",
+      "points": 5,
+      "comments": 1,
+      "created_at": "2026-12-03T10:58:21Z",
+      "matched_queries": [
+        "social media"
+      ],
+      "tags": [
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50739356",
+      "title": "OpenAI warns employees not to use AI on factoring, discrete log, crypto math",
+      "url": "https://twitter.com/theinformation/status/2128164816128745570",
+      "author": "madars",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T01:26:26Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "crypto",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50749407",
+      "title": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
+      "url": "https://github.com/elsehow/cos-kit",
+      "author": "ifelsehow",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T17:34:32Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50747291",
+      "title": "An AI Company Is Ripping Us Off (Kurzgesagt) [video]",
+      "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "author": "hysan",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T15:33:30Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50750008",
+      "title": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+      "url": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793",
+      "author": "jethronethro",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T18:11:23Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "ai",
+        "marketing",
+        "saas",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50745976",
+      "title": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd",
+      "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9112631/dean-of-valuation-aswath-damodaran-says-anthropic-s-valuation-is-absurd-is-he-right/",
+      "author": "mgh2",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T14:13:11Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50750982",
+      "title": "How to Quit Your Job",
+      "url": "https://twitter.com/spakhm/status/2128550337388872098",
+      "author": "tosh",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T19:18:30Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50748887",
+      "title": "Fake GitHub Stars amongst startups – GitHub decides to ban detection?",
+      "url": "https://fullanalysis.substack.com/p/fake-github-stars-amongst-startups",
+      "author": "pierrefermat1",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-03T17:06:58Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "github",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50748198",
+      "title": "Ask HN: Freelance Programmers – Where are you pivoting?",
+      "url": "https://news.ycombinator.com/item?id=50748198",
+      "author": "brokegrammer",
+      "points": 4,
+      "comments": 2,
+      "created_at": "2026-12-03T16:24:17Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "side-business"
+      ]
+    },
+    {
+      "item_id": "50749806",
+      "title": "One AI agent does the work, another reviews it, a human signs off",
+      "url": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
+      "author": "andyzzz",
+      "points": 4,
+      "comments": 2,
+      "created_at": "2026-12-03T17:58:50Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749869",
+      "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
+      "url": "https://www.reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02/",
+      "author": "samudrijan",
+      "points": 4,
+      "comments": 2,
+      "created_at": "2026-12-03T18:03:03Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50750172",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "author": "xnx",
+      "points": 4,
+      "comments": 1,
+      "created_at": "2026-12-03T18:21:24Z",
+      "matched_queries": [
+        "AI",
+        "Google"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50742430",
+      "title": "6 days ago: I have a sneaking suspicion that OpenAI is nearing a break in ECC",
+      "url": "https://twitter.com/cass_on_mars/status/2126012218609213456",
+      "author": "gdeglin",
+      "points": 4,
+      "comments": 1,
+      "created_at": "2026-12-03T08:12:20Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50746416",
+      "title": "MiniMax M4 Debuts on MiniMax Code",
+      "url": "https://twitter.com/MiniMax_Code/status/2128480966150885869",
+      "author": "theanonymousone",
+      "points": 4,
+      "comments": 1,
+      "created_at": "2026-12-03T14:40:35Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750316",
+      "title": "OpenAI: We Measure Alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "author": "acossta",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T18:31:54Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749758",
+      "title": "Chinese AI experts reject Anthropic and OpenAI calls to 'pace' frontier research",
+      "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+      "author": "echelon",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T17:56:27Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50738710",
+      "title": "OpenAI models including Astra coming to Grok Build",
+      "url": "https://twitter.com/OpenAI/status/2128275305320399293",
+      "author": "s314",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T00:16:09Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50747126",
+      "title": "Ask HN: Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, why?",
+      "url": "https://news.ycombinator.com/item?id=50747126",
+      "author": "dclavijo",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T15:23:21Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751386",
+      "title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity",
+      "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/",
+      "author": "gmays",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T19:47:26Z",
+      "matched_queries": [
+        "LLM"
+      ],
+      "tags": [
+        "llm",
+        "semiconductor"
+      ]
+    },
+    {
+      "item_id": "50742575",
+      "title": "Tell HN: Laravel Sheets",
+      "url": "https://news.ycombinator.com/item?id=50742575",
+      "author": "petervandijck",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T08:32:16Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50751225",
+      "title": "YouTube TV raises prices again, adding $7 to its base plan",
+      "url": "https://www.neowin.net/news/youtube-tv-raises-prices-again-adding-7-to-its-base-plan/",
+      "author": "bundie",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-03T19:34:02Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "inflation",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50737941",
+      "title": "Sack unpatriotic staff and reinstate the \"loyal toast\", ex-Australian PM says",
+      "url": "https://www.smh.com.au/national/sack-unpatriotic-teachers-and-bring-back-the-loyal-toast-abbott-says-in-us-20261203-p61jda.html",
+      "author": "Alien1Being",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-02T23:10:07Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50751615",
+      "title": "ChatGPT Plus users are burning through their new usage limit fast",
+      "url": "https://www.techradar.com/ai-platforms-assistants/im-already-down-25-percent-in-seven-minutes-chatgpt-plus-users-are-discovering-just-how-quickly-they-can-burn-through-their-new-usage-limits",
+      "author": "billybuckwheat",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T20:05:04Z",
+      "matched_queries": [
+        "AI",
+        "LLM",
+        "SEO"
+      ],
+      "tags": [
+        "ai",
+        "llm",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751347",
+      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+      "author": "notfried",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T19:43:11Z",
+      "matched_queries": [
+        "AI",
+        "LLM"
+      ],
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50750678",
+      "title": "'Just Ridiculous': A Famed Philosopher Takes on AI Consciousness",
+      "url": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
+      "author": "danielam",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T18:56:42Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50746821",
+      "title": "Show HN: SkillUnit – build your agent skill from your tests",
+      "url": "https://github.com/Elecash/skillunit",
+      "author": "elecash",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T15:05:35Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749174",
+      "title": "Bash and JSON Is All You Need: Microsoft Deletes Every Agent Tool, Beats Claude",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "author": "mrkn1",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T17:22:46Z",
+      "matched_queries": [
+        "Claude",
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50745259",
+      "title": "GTA VI port dev arrested, claims 600k in Damages Over Claude Exploit",
+      "url": "https://www.reddit.com/r/gamingnews/comments/1ybqr1z/gta_vi_pc_port_project_founder_reportedly/",
+      "author": "binyu",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T13:24:06Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50742657",
+      "title": "Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices",
+      "url": "https://twitter.com/SemiAnalysis_/status/2128294227326926985",
+      "author": "tosh",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T08:39:41Z",
+      "matched_queries": [
+        "Claude",
+        "Google"
+      ],
+      "tags": [
+        "ai",
+        "inflation",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50748910",
+      "title": "Show HN: CodeYam, a free software factory for the coding agent you use",
+      "url": "https://github.com/codeyam-ai/codespaces-starter",
+      "author": "nadis",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T17:08:12Z",
+      "matched_queries": [
+        "agents",
+        "startup"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50751784",
+      "title": "More Canadian founders are building at home. Next question is where they sell",
+      "url": "https://betakit.com/more-canadian-founders-are-building-at-home-the-next-question-is-where-they-sell/",
+      "author": "ClearwayLaw",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-03T20:16:38Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50736379",
+      "title": "Adc day1 – Haskell – fewest characters [video]",
+      "url": "https://www.youtube.com/watch?v=MXy0XvhbfwU",
+      "author": "hgp22",
+      "points": 3,
+      "comments": 1,
+      "created_at": "2026-12-02T21:19:53Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50751074",
+      "title": "AI as a Wysiwyg",
+      "url": "https://quirksmode.org/quirksblog/2026/1203-ai-wysiwyg.html",
+      "author": "roosgit",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T19:23:30Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50750698",
+      "title": "Is AI Positioning for a Bailout?",
+      "url": "https://oshea00.github.io/posts/ai-bailout-positioning/",
+      "author": "r00tanon",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T18:58:16Z",
+      "matched_queries": [
+        "AI",
+        "GitHub"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50747050",
+      "title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem",
+      "url": "https://github.com/openai/mcpfs",
+      "author": "dvaplima",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T15:18:21Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50743618",
+      "title": "OpenAI Faces Human Rights Complaint over Climate Emissions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions",
+      "author": "maxatleitmotiv",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T10:31:20Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50746166",
+      "title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+      "url": "https://github.com/RawTrail/RawTrail",
+      "author": "getvictor",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T14:25:08Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50745457",
+      "title": "Anthropic posts Claude's claimed disproof of invariant subspace problem",
+      "url": "https://mlq.ai/news/anthropic-posts-claudes-claimed-disproof-of-invariant-subspace-problem/",
+      "author": "cybermango",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T13:38:04Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751206",
+      "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "author": "vsunderland",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T19:32:49Z",
+      "matched_queries": [
+        "agents",
+        "GitHub",
+        "startup"
+      ],
+      "tags": [
+        "agents",
+        "github",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750027",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "author": "rahimnathwani",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T18:12:31Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50749101",
+      "title": "What's the best coding agent harness? I built a benchmark to find out",
+      "url": "https://fariszr.com/benchmarks/",
+      "author": "fariszr",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T17:19:17Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents"
+      ]
+    },
+    {
+      "item_id": "50751923",
+      "title": "Robot gun dog sent into combat against gangs",
+      "url": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/",
+      "author": "garbawarb",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T20:27:16Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751586",
+      "title": "Open sourcing PG Proxy: How we proxy 4T queries a month",
+      "url": "https://www.datadoghq.com/blog/open-source-pg-proxy/",
+      "author": "makaimc",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T20:03:39Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "content-marketing",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50749166",
+      "title": "MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "author": "dvaplima",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T17:22:21Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50743083",
+      "title": "Is this the earliest example of AI psychosis?",
+      "url": "https://www.washingtonpost.com/technology/2022/06/11/google-ai-lamda-blake-lemoine/",
+      "author": "nervous_north",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T09:29:21Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50740074",
+      "title": "High-Speed Autonomous Off-Road Navigation: Trail Racing with UMV [video]",
+      "url": "https://www.youtube.com/watch?v=dx8HOOTfwDE",
+      "author": "jonah",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T02:50:02Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50751738",
+      "title": "Xbox CLI",
+      "url": "https://github.com/xbox/cli",
+      "author": "plurby",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T20:13:15Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50738386",
+      "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
+      "url": "https://www.afp.com/en/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-china",
+      "author": "cdrnsf",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-02T23:48:40Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "geopolitics",
+        "saas",
+        "semiconductor"
+      ]
+    },
+    {
+      "item_id": "50748150",
+      "title": "\"Bitcoin is an inflation hedge\"",
+      "url": "https://twitter.com/ParadisLabs/status/2128461591100186733",
+      "author": "doener",
+      "points": 3,
+      "comments": 0,
+      "created_at": "2026-12-03T16:21:51Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "crypto",
+        "inflation",
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50747616",
+      "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+      "author": "bookofjoe",
+      "points": 2,
+      "comments": 4,
+      "created_at": "2026-12-03T15:52:12Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50737766",
+      "title": "Show HN: Vibefield, a zooming user interface for LLMs",
+      "url": "https://www.vibefield.ai",
+      "author": "p_pourdavood",
+      "points": 2,
+      "comments": 2,
+      "created_at": "2026-12-02T22:57:06Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50750181",
+      "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "author": "digital55",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T18:22:15Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50743781",
+      "title": "Show HN: Omasheet – A Spreadsheet with Exact Numerics",
+      "url": "https://news.ycombinator.com/item?id=50743781",
+      "author": "librasteve",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T10:52:14Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50742259",
+      "title": "Ask HN: Legal to have two Claude Ultra subscriptions?",
+      "url": "https://news.ycombinator.com/item?id=50742259",
+      "author": "apt-apt-apt-apt",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T07:54:33Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749954",
+      "title": "F-Office: Rust layout, rendering and editing engine for DOCX built for AI agents",
+      "url": "https://github.com/osolmaz/f-office",
+      "author": "rahimnathwani",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T18:08:24Z",
+      "matched_queries": [
+        "agents",
+        "GitHub"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50747448",
+      "title": "Ionos Security Advisory and current incident",
+      "url": "https://status.ionos.cloud/incidents/3pxl5h24h79m",
+      "author": "schaum",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T15:41:55Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50738821",
+      "title": "Show HN: InfraQuine – Self-replicating AWS Infra plus App that fits in a QR code",
+      "url": "https://tn5pccgxedjlvjdjcftiahbawa0ipfpc.lambda-url.ap-southeast-2.on.aws/",
+      "author": "purple-leafy",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-03T00:24:10Z",
+      "matched_queries": [
+        "side project"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50737612",
+      "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "url": "https://tierwyn.dev/",
+      "author": "rdeangel",
+      "points": 2,
+      "comments": 1,
+      "created_at": "2026-12-02T22:46:10Z",
+      "matched_queries": [
+        "side project"
+      ],
+      "tags": [
+        "agents"
+      ]
+    },
+    {
+      "item_id": "50752000",
+      "title": "Tesla scraps AI4.5 chip over memory bandwidth issues",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
+      "author": "mgh2",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:33:18Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai",
+        "semiconductor"
+      ]
+    },
+    {
+      "item_id": "50751810",
+      "title": "How to Understand the NSA's and Big Tech's AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "author": "jonbaer",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:18:30Z",
+      "matched_queries": [
+        "AI",
+        "SEO"
+      ],
+      "tags": [
+        "ai",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751609",
+      "title": "Introducing Frontier for All – Open AI Foundation",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "author": "dvaplima",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:04:50Z",
+      "matched_queries": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751581",
+      "title": "Show HN: A map of 17.000 projects on HN since 2001",
+      "url": "https://looz.togoder.click/map.html",
+      "author": "tanevanwifferen",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:03:04Z",
+      "matched_queries": [
+        "AI",
+        "Claude",
+        "SEO",
+        "startup",
+        "side project"
+      ],
+      "tags": [
+        "ai",
+        "seo",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50751570",
+      "title": "A lesson from 2026's biggest sandbox escape",
+      "url": "https://arker.ai/blog/a-lesson-from-a-big-escape",
+      "author": "calebhwin",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:02:00Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50750315",
+      "title": "OpenRSI-Physics: AI agents find 39 new discoveries and 5 rediscoveries",
+      "url": "https://openrsi.foundation/openrsi-physics/#discoveries",
+      "author": "cybermango",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T18:31:50Z",
+      "matched_queries": [
+        "AI",
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749469",
+      "title": "Unauthenticated RCE in health insurance software serving 40M+ people",
+      "url": "https://codeant.ai/security-research/cve-2026-82489-openimis-reportbro-preview-rce",
+      "author": "Amartya_jha",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T17:38:23Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50748814",
+      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+      "author": "MadrasThorn",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T17:02:41Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50747457",
+      "title": "Show HN: Nogt – Self-hosted remote control for Claude Code",
+      "url": "https://github.com/ncuria/nogt",
+      "author": "plikd",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T15:42:27Z",
+      "matched_queries": [
+        "Claude",
+        "LLM",
+        "startup"
+      ],
+      "tags": [
+        "ai",
+        "github",
+        "llm",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50746752",
+      "title": "Show HN: I built a coding agent to learn Harness Engineering",
+      "url": "https://github.com/getagni/agni",
+      "author": "annanay",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T15:01:30Z",
+      "matched_queries": [
+        "Claude",
+        "LLM"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50746483",
+      "title": "Ask HN: What's the ROI on your Claude subscription?",
+      "url": "https://news.ycombinator.com/item?id=50746483",
+      "author": "gabriel-g2",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T14:44:54Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50748254",
+      "title": "Horcrux Diary – Browser-based interactive parchment with OCR and AI",
+      "url": "https://news.ycombinator.com/item?id=50748254",
+      "author": "AgehaCho",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T16:27:48Z",
+      "matched_queries": [
+        "LLM",
+        "side project"
+      ],
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50748014",
+      "title": "My new OS built from scratch – not Linux, not Unix, and not a distro",
+      "url": "https://hackaday.io/project/207536-limonos-new-os",
+      "author": "Drfoxi",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T16:14:26Z",
+      "matched_queries": [
+        "LLM"
+      ],
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50747613",
+      "title": "Almost Three-Quarters of the World Regularly Uses the Internet",
+      "url": "https://ourworldindata.org/data-insights/almost-three-quarters-of-the-world-regularly-uses-the-internet",
+      "author": "karakoram",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T15:52:07Z",
+      "matched_queries": [
+        "LLM"
+      ],
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50746721",
+      "title": "PyPy v8.1.1 Release",
+      "url": "https://pypy.org/posts/2026/12/pypy-v811-release.html",
+      "author": "lumpa",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T14:59:38Z",
+      "matched_queries": [
+        "LLM"
+      ],
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50751476",
+      "title": "Agent Management Science: The New Science of Managing Agents",
+      "url": "https://agent-sciences.org/blog/ams/",
+      "author": "simonpure",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T19:54:02Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50750099",
+      "title": "Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana",
+      "url": "https://app.getprovably.com/",
+      "author": "theycallmeibra",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T18:17:24Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749817",
+      "title": "Stop parallel coding agents from overwriting each other's files",
+      "url": "https://github.com/memrohq/memro",
+      "author": "Alien_here",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T17:59:47Z",
+      "matched_queries": [
+        "agents",
+        "GitHub"
+      ],
+      "tags": [
+        "agents",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749089",
+      "title": "Tinyagent – a ReAct agent loop you can read in one sitting (~600 LOC TS)",
+      "url": "https://github.com/riverlee798/tinyagent",
+      "author": "riverlee798",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T17:18:44Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50740545",
+      "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "url": "https://news.ycombinator.com/item?id=50740545",
+      "author": "tanin",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T03:56:54Z",
+      "matched_queries": [
+        "automation"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "automation"
+      ]
+    },
+    {
+      "item_id": "50752291",
+      "title": "DoorDash Cybersecurity Incident",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+      "author": "wmchen",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:52:08Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752074",
+      "title": "Rumors Will Metastasize",
+      "url": "https://soatok.blog/2026/12/02/rumors-will-metastasize/",
+      "author": "contact9879",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:37:22Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "content-marketing",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751857",
+      "title": "With a Counterexample, Mathematicians Show That It's an Unfair World",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "author": "jonbaer",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T20:21:46Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50750450",
+      "title": "Google Engineers Exploring \"Extmem\" for Linux NUMA-Aware Boot Memory Carving",
+      "url": "https://www.phoronix.com/news/Linux-Extmem",
+      "author": "speckx",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T18:40:10Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50747827",
+      "title": "Google's Conversational Analytics and PostgreSQL/MySQL",
+      "url": "https://schemaweaver.dev/blog/google-conversational-analytics-schemaweaver",
+      "author": "Vivek-KY",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T16:03:33Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "content-marketing",
+        "creator-tools"
+      ]
+    },
+    {
+      "item_id": "50746555",
+      "title": "Show HN: SlashLink: Pay-as-you-go Amazon affiliate links that route by country",
+      "url": "https://slashlink.app/",
+      "author": "rishikeshs",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T14:50:12Z",
+      "matched_queries": [
+        "Google",
+        "SaaS",
+        "newsletter"
+      ],
+      "tags": [
+        "affiliate",
+        "content-marketing",
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50747621",
+      "title": "Why the Global Solar Buildout Is Slowing Down [video]",
+      "url": "https://www.youtube.com/watch?v=kQ_ku400VsM",
+      "author": "toomuchtodo",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T15:52:29Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50744353",
+      "title": "Mr. Amodei, tear down this wall [video]",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "author": "doener",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T11:56:45Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50741867",
+      "title": "Using Apple Vision Pro During Surgery (yes, real surgery) [video]",
+      "url": "https://www.youtube.com/watch?v=_pORUZ9-054",
+      "author": "owenpalmer",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T07:06:30Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50739909",
+      "title": "Who Killed the Internet's Business Model? [video]",
+      "url": "https://www.youtube.com/watch?v=KQg0BD15fUw",
+      "author": "mooreds",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T02:27:27Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50750399",
+      "title": "Openware: Open-source firmware for the Miniware TS1C cordless soldering station",
+      "url": "https://github.com/openware-project/openware-ts1c",
+      "author": "titusblair",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T18:37:05Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50750351",
+      "title": "Laravel for x86-64 Assembly",
+      "url": "https://github.com/Dava96/laravel-assembly-x86-64",
+      "author": "dupontcyborg",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T18:34:23Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50748113",
+      "title": "Open letter to Ursula von der Leyen",
+      "url": "https://twitter.com/brivael/status/2128437419934376332",
+      "author": "mudil",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T16:20:02Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50746228",
+      "title": "Intersolve (gift card processor) hacked",
+      "url": "https://www.status.intersolve.com",
+      "author": "RetroTechie",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T14:29:01Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50746036",
+      "title": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+      "url": "https://locally.build/",
+      "author": "tombuildsstuff",
+      "points": 2,
+      "comments": 0,
+      "created_at": "2026-12-03T14:17:12Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750075",
+      "title": "Ask HN: Is it ok to have two Claude Ultra subscriptions?",
+      "url": "https://news.ycombinator.com/item?id=50750075",
+      "author": "apt-apt-apt-apt",
+      "points": 1,
+      "comments": 4,
+      "created_at": "2026-12-03T18:15:48Z",
+      "matched_queries": [
+        "Claude",
+        "LLM"
+      ],
+      "tags": [
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50750766",
+      "title": "Ask HN: Has AI changed what your team is willing to self-host at work?",
+      "url": "https://news.ycombinator.com/item?id=50750766",
+      "author": "guywithnoh",
+      "points": 1,
+      "comments": 2,
+      "created_at": "2026-12-03T19:03:37Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50747298",
+      "title": "Enabling Materialized Views for DuckDB",
+      "url": "https://github.com/openivm/openivm",
+      "author": "ila_b",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T15:34:19Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50751471",
+      "title": "Show HN: Handroll, like Claude's \"Install as app\" but self-hosted for your phone",
+      "url": "https://github.com/gethandroll/handroll",
+      "author": "jhbarnett",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T19:53:51Z",
+      "matched_queries": [
+        "Claude",
+        "GitHub"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50748081",
+      "title": "Checking LemmaScript Contracts Against Quint Protocols",
+      "url": "https://midspiral.com/blog/lemmascript-quint-checking-lemmascript-contracts-against-quint-protocols/",
+      "author": "namin",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T16:18:27Z",
+      "matched_queries": [
+        "Claude",
+        "LLM"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50751531",
+      "title": "Welding Outer Space: Reuniting Jurisdiction and Control for Orbital Data Centers",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7440861",
+      "author": "toomuchtodo",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T19:59:03Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50744664",
+      "title": "Create a Chatbot with Google Generative AI and Quarkus",
+      "url": "https://www.loicmathieu.fr/wordpress/informatique/create-a-chatbot-with-google-generative-ai-and-quarkus/",
+      "author": "loicmathieu",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T12:31:42Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50742178",
+      "title": "A.I. 'Makes Nuclear Weapons Look Like Nothing' [video]",
+      "url": "https://www.youtube.com/watch?v=A_156w0aYtU",
+      "author": "mooreds",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T07:43:45Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50737321",
+      "title": "The Weird 1977 Book Behind The Sims [video]",
+      "url": "https://www.youtube.com/watch?v=3A7OUxer4FI",
+      "author": "Fudgel",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-02T22:25:30Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50748482",
+      "title": "Bruckhoff: Rumors that 2048-bit RSA is no longer safe more likely",
+      "url": "https://twitter.com/franzbruckhoff/status/2128452499006751053",
+      "author": "oger",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T16:42:06Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50739153",
+      "title": "Small 3D printing side project",
+      "url": "https://strata-support-studio.pages.dev/#printers",
+      "author": "BonkerWonkers",
+      "points": 1,
+      "comments": 1,
+      "created_at": "2026-12-03T01:01:33Z",
+      "matched_queries": [
+        "side project"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50752314",
+      "title": "A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
+      "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d",
+      "author": "skadamat",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:53:37Z",
+      "matched_queries": [
+        "AI",
+        "SEO"
+      ],
+      "tags": [
+        "ai",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752308",
+      "title": "So Many AI Agent Startups So We Created SmartAss AI",
+      "url": "https://smart-ass-ai.biz/",
+      "author": "cosamalabs",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:53:20Z",
+      "matched_queries": [
+        "AI",
+        "agents",
+        "SEO",
+        "startup"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "seo",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50752009",
+      "title": "The Happiest Mathematician in the World",
+      "url": "https://nymag.com/intelligencer/article/kevin-buzzard-lean-math-ai-profile.html",
+      "author": "digital55",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:33:42Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751393",
+      "title": "Devin for Gaming – build your own Xbox games with Unity, Unreal Engine",
+      "url": "https://devin.ai/gaming",
+      "author": "plurby",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:48:00Z",
+      "matched_queries": [
+        "AI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751132",
+      "title": "2026 Agent Wrapped",
+      "url": "https://2026.agent-wrapped.ai/",
+      "author": "bostonaholic",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:28:09Z",
+      "matched_queries": [
+        "AI",
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50750889",
+      "title": "AI Project Starter for NRF Connect SDK",
+      "url": "https://www.nordicsemi.com/Resources/AI-Project-Starter",
+      "author": "hasheddan",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:12:15Z",
+      "matched_queries": [
+        "AI",
+        "startup"
+      ],
+      "tags": [
+        "ai",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750336",
+      "title": "Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch",
+      "url": "https://lumiomac.com/",
+      "author": "lumiomac",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:33:22Z",
+      "matched_queries": [
+        "AI",
+        "LLM",
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50752311",
+      "title": "OpenZiti uses ML-KEM by default",
+      "url": "https://blog.openziti.io/openziti-ml-kem-by-default",
+      "author": "dovholuknf",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:53:22Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50750240",
+      "title": "Show HN: Limen – Muse as an OpenAI-Compatible API",
+      "url": "https://github.com/streambinder/limen",
+      "author": "dpucci",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:26:40Z",
+      "matched_queries": [
+        "OpenAI",
+        "LLM",
+        "GitHub"
+      ],
+      "tags": [
+        "ai",
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50747466",
+      "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+      "url": "https://depthfield.photo/",
+      "author": "VintageData",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T15:43:07Z",
+      "matched_queries": [
+        "OpenAI",
+        "LLM",
+        "Google",
+        "startup",
+        "side project"
+      ],
+      "tags": [
+        "ai",
+        "llm",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50744173",
+      "title": "Chess Openings",
+      "url": "https://chess-visualization.joshuadam.com/",
+      "author": "jonbaer",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T11:34:14Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50744059",
+      "title": "OpenAI Erlang SDK – Native OpenAI API Integration for Erlang/OTP",
+      "url": "https://github.com/scalicon/openai-erlang",
+      "author": "vkatsuba",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T11:22:06Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50740896",
+      "title": "Is OpenAI Codex Safe to Use? Security Risks, Sandbox Modes and Best Practices",
+      "url": "https://www.cybedefend.com/en/blog/openai-codex-security-risks-best-practices",
+      "author": "tgbaggio",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T04:54:40Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50738137",
+      "title": "We stopped worrying OpenAI/Anthropic profits and built our own humble system",
+      "url": "https://vektormemory.com/blog/v2-0-12-vektor-memory-now-does-more-than-agent-memory",
+      "author": "minimaxa",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T23:28:58Z",
+      "matched_queries": [
+        "OpenAI"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50737921",
+      "title": "OpenAI: Preserve GPT-6 and Other Legacy Models. Protect Our Freedom to Choose",
+      "url": "https://drive.google.com/file/d/1LWbWO8dO5gN-V6oD7CAXRtLo_f1Mi0-I/view?usp=drivesdk",
+      "author": "Roger-Evelyn",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T23:08:23Z",
+      "matched_queries": [
+        "OpenAI",
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50751979",
+      "title": "Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost)",
+      "url": "https://merlin.dev",
+      "author": "zsolt_terek",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:31:38Z",
+      "matched_queries": [
+        "Claude",
+        "SEO"
+      ],
+      "tags": [
+        "ai",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50750825",
+      "title": "Show HN: InClipp – Descript-style editor that Claude can drive (MCP)",
+      "url": "https://inclipp.com/",
+      "author": "ipselon",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:07:08Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50747204",
+      "title": "Show HN: kllm – Free Kaggle GPUs as a local server for Claude Code and opencode",
+      "url": "https://github.com/SANTHAN-KUMAR/kllm",
+      "author": "santhan_kumar",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T15:28:16Z",
+      "matched_queries": [
+        "Claude",
+        "LLM"
+      ],
+      "tags": [
+        "ai",
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50745582",
+      "title": "Local-first <1ms Bash guardrail and decision trace CLI for Claude Code, Codex",
+      "url": "https://github.com/aisona-lab/tucana-code",
+      "author": "aisonalab",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T13:46:32Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50744439",
+      "title": "Show HN: Zashiki – See which of your Claude Code sessions is waiting on you",
+      "url": "https://github.com/kounetsuman/zashiki",
+      "author": "kounetsuman",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T12:07:28Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50742903",
+      "title": "Show HN: AgentProof – A flight recorder for Claude Code and MCP agents",
+      "url": "https://agentproofchain.com/claude/",
+      "author": "officialgovera",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T09:07:40Z",
+      "matched_queries": [
+        "Claude"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50752140",
+      "title": "Llama.cpp added support for unreleased qwen4 models",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33626",
+      "author": "Retro_Dev",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:41:59Z",
+      "matched_queries": [
+        "LLM",
+        "GitHub"
+      ],
+      "tags": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50751269",
+      "title": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures",
+      "url": "https://github.com/derbaroser-eng/agent-reliability-forensics",
+      "author": "dbaros",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:36:42Z",
+      "matched_queries": [
+        "LLM",
+        "agents",
+        "GitHub"
+      ],
+      "tags": [
+        "agents",
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50751235",
+      "title": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
+      "url": "https://pallakatos.github.io/neurogit-gfn/",
+      "author": "pallakatos",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:34:24Z",
+      "matched_queries": [
+        "LLM",
+        "GitHub"
+      ],
+      "tags": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50750789",
+      "title": "Show HN: MicroReel – Play YouTube Shorts while waiting for LLM responses",
+      "url": "https://microreel-beta.vercel.app/",
+      "author": "danny427",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:04:57Z",
+      "matched_queries": [
+        "LLM",
+        "YouTube"
+      ],
+      "tags": [
+        "llm",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50750407",
+      "title": "Show HN: Running a 27B LLM with 176K context on a single RTX 4090",
+      "url": "https://github.com/spk-c/ninfer-all-rtx4090",
+      "author": "slpdev",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:37:34Z",
+      "matched_queries": [
+        "LLM",
+        "GitHub"
+      ],
+      "tags": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50748437",
+      "title": "Show HN: LLM-Sonify – Hear a small LLM think",
+      "url": "https://sonify.mattdeeds.com/",
+      "author": "mdeeds",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:37:53Z",
+      "matched_queries": [
+        "LLM",
+        "side project"
+      ],
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50748029",
+      "title": "I Know Kung-Fu? Introducing Lumen: Plug and Play Intelligence for Any LLM",
+      "url": "https://solvingsteve.github.io/LUMEN/about.html",
+      "author": "solvingSteve",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:15:12Z",
+      "matched_queries": [
+        "LLM"
+      ],
+      "tags": [
+        "github",
+        "llm"
+      ]
+    },
+    {
+      "item_id": "50748009",
+      "title": "Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models",
+      "url": "https://verisky.app/sail/",
+      "author": "NickOTeen",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:14:13Z",
+      "matched_queries": [
+        "LLM",
+        "startup"
+      ],
+      "tags": [
+        "llm",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50750386",
+      "title": "Productive Friction: Keep learning when agents write the code",
+      "url": "https://thelastsoftwareengineer.substack.com/p/productive-friction-keep-learning",
+      "author": "azhenley",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:36:27Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents"
+      ]
+    },
+    {
+      "item_id": "50749995",
+      "title": "Trotta Mail, secure email inboxes for AI agents",
+      "url": "https://trotta.email/docs",
+      "author": "felastanfordyc",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:10:40Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749669",
+      "title": "Anthropic uses honeytokens to halt rogue AI agents",
+      "url": "https://mlq.ai/news/anthropic-uses-honeytokens-and-inference-hooks-to-halt-rogue-ai-agents/",
+      "author": "cybermango",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:50:15Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50749520",
+      "title": "FreeHand, an agent harness that leaves the decisions to the model",
+      "url": "https://github.com/microsoft/FreeHand",
+      "author": "layer8",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:40:55Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749232",
+      "title": "Taste – Zero-config session-taste packer for AI agents",
+      "url": "https://github.com/dvcoolarun/taste-ai",
+      "author": "notoriousarun",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:25:26Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749210",
+      "title": "Show HN: Free MCP server for US property and city records",
+      "url": "https://github.com/L3R-AI/l3r-mcp",
+      "author": "danekveton",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:24:31Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "ai",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50748818",
+      "title": "Rev.ng Studio: a decompiler for your agent",
+      "url": "https://rev.ng/blog/introducing-revng-studio",
+      "author": "aleclm",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:02:45Z",
+      "matched_queries": [
+        "agents"
+      ],
+      "tags": [
+        "agents",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50751085",
+      "title": "Fontliberator – automatic font clean-room reimplementor",
+      "url": "https://github.com/robinpie/fontliberator",
+      "author": "droidjj",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:24:41Z",
+      "matched_queries": [
+        "automation",
+        "GitHub"
+      ],
+      "tags": [
+        "automation",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50744436",
+      "title": "Using Python and nanocode Agent to automate playing NDS",
+      "url": "https://ivek.gg/blog/projects/python/automation/2026/11/21/nanocode-plays-ds.html",
+      "author": "someonefrom80s",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T12:07:06Z",
+      "matched_queries": [
+        "automation"
+      ],
+      "tags": [
+        "agents",
+        "automation",
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50752223",
+      "title": "Spaceballs Inspired a Generation. Would You Like to Be Part of Their Story?",
+      "url": "https://www.reddit.com/r/amiga/comments/1yc0yxp/spaceballs_inspired_a_generation_would_you_like/",
+      "author": "doener",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:47:16Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752199",
+      "title": "Someone Built a Loving Recreation of Deep Space Nine in No Man's Sky",
+      "url": "https://blog.curiousquail.com/heres-a-cool-thing-someone-built-a-loving-recreation-of-deep-space-nine-in-no-mans-sky/",
+      "author": "speckx",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:45:18Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "content-marketing",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752153",
+      "title": "Butterfly Pond (linux) Early preview",
+      "url": "https://www.butterfly.so/pond",
+      "author": "627467",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:42:43Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752149",
+      "title": "Is Software Getting Better?",
+      "url": "https://olivergilan.com/is-software-getting-better/",
+      "author": "OliverGilan",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:42:30Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50752058",
+      "title": "Metricool: State of Social Media 2027 [pdf]",
+      "url": "https://metricool.com/wp-content/uploads/state-of-social-media-2027-EN.pdf",
+      "author": "petecooper",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:36:24Z",
+      "matched_queries": [
+        "SEO",
+        "social media"
+      ],
+      "tags": [
+        "seo",
+        "social-media"
+      ]
+    },
+    {
+      "item_id": "50752004",
+      "title": "Cheap Code, Expensive Trust",
+      "url": "https://sergimansilla.com/blog/cheap-code-expensive-trust/",
+      "author": "sergimansilla",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:33:23Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "content-marketing",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751998",
+      "title": "Fighting contact form slop with a model",
+      "url": "https://www.coryd.dev/posts/2026/fighting-contact-form-slop-with-a-model",
+      "author": "cdrnsf",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:32:56Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751719",
+      "title": "Show HN: KestrelLock – Offline, one-time-purchase Windows privacy utilities",
+      "url": "https://kestrellock.com/",
+      "author": "evergreentools",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:11:35Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751704",
+      "title": "UK cyber-agency: undisclosed issue with current cryptography no immediate threat",
+      "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "author": "nephihaha",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:10:43Z",
+      "matched_queries": [
+        "SEO"
+      ],
+      "tags": [
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50751635",
+      "title": "Benchmarking 12 open-source repos on GitHub Actions vs. our runners",
+      "url": "https://github.com/Ground-box/benchmarks",
+      "author": "kurtistryber",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:06:16Z",
+      "matched_queries": [
+        "SEO",
+        "GitHub"
+      ],
+      "tags": [
+        "github",
+        "seo"
+      ]
+    },
+    {
+      "item_id": "50750232",
+      "title": "Google's Technical PQC Strategy",
+      "url": "https://cloud.google.com/security/resources/post-quantum-cryptography",
+      "author": "mikeleeorg",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:26:06Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50749519",
+      "title": "Google DeepMind Claims Cohen-Lenstra 5-Torsion Proof with Gemini 4",
+      "url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/",
+      "author": "cybermango",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:40:48Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50745968",
+      "title": "Show HN: Smart AI Keyboard: Translate",
+      "url": "https://play.google.com/store/apps/details?id=smart.ai.keyboard&hl=en_US",
+      "author": "aikeyboard",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T14:12:46Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50743516",
+      "title": "Does Googlebot scroll, click or wait?",
+      "url": "https://www.fullstackoptimization.com/a/generative-ai-google-search-clicks",
+      "author": "franze",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T10:17:03Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "item_id": "50743011",
+      "title": "Average 5-torsion in class groups of imaginary quadratic fields equals 2",
+      "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
+      "author": "acossta",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T09:20:20Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50741284",
+      "title": "LinkMate: An offline-first link saver for Android, no account needed",
+      "url": "https://play.google.com/store/apps/details?id=com.pixelplot.linkmate&hl=en_US",
+      "author": "pixelplotapp",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T05:53:08Z",
+      "matched_queries": [
+        "Google"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50752257",
+      "title": "Riemann Is Proven. What Does That Mean for the Rest of Us?",
+      "url": "https://www.youtube.com/watch?v=kXMGtFHSnDQ",
+      "author": "noworld",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:49:43Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50750227",
+      "title": "Nvidia is lying to you about DLSS 5 [video]",
+      "url": "https://www.youtube.com/watch?v=7Nl_a8KruMo",
+      "author": "ibobev",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:25:42Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "semiconductor",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50749637",
+      "title": "How Does ChatGPT Work? (Aquinas 101) [video]",
+      "url": "https://www.youtube.com/watch?v=42I2j7zFHLo",
+      "author": "danielam",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T17:48:18Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50747859",
+      "title": "Live: Nvidia CEO Jensen Huang Testifies in US Senate [video]",
+      "url": "https://www.youtube.com/watch?v=NMonnTJy3c8",
+      "author": "ankitg12",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:05:25Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "semiconductor",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50747315",
+      "title": "3-D Printing Woodworking [video]",
+      "url": "https://www.youtube.com/watch?v=kqctd5HHQRQ",
+      "author": "gus_massa",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T15:35:13Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50746507",
+      "title": "Majorana 2 Explained: The road to 1000x improvement [video]",
+      "url": "https://www.youtube.com/watch?v=ytfzbmLCTas",
+      "author": "himata4113",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T14:46:41Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50745952",
+      "title": "DIY Metal Injection Molding with Injekto M [video]",
+      "url": "https://www.youtube.com/watch?v=Ys-RMVJ89dk",
+      "author": "o4c",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T14:11:35Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50744989",
+      "title": "Show HN: We let our AI chief of staff give our product tour",
+      "url": "https://www.youtube.com/watch?v=wNTBftKVHtY",
+      "author": "sparkystacey",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T13:02:35Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50737668",
+      "title": "Local AI for Xmas [video]",
+      "url": "https://www.youtube.com/watch?v=YyK1W5E-S7k",
+      "author": "hsnewman",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T22:50:00Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50737071",
+      "title": "Palmer Luckey on War 2.0 [video]",
+      "url": "https://www.youtube.com/watch?v=QARxiqCkJF4",
+      "author": "simonebrunozzi",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T22:05:45Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50736853",
+      "title": "WeebTube–YouTube for Anime",
+      "url": "https://weebtube.cc/",
+      "author": "iloveyoutwo",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T21:51:58Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50736838",
+      "title": "One day, someone will ask what you did in 2027 [video]",
+      "url": "https://www.youtube.com/watch?v=ZSHa-EuNJao",
+      "author": "tectonic",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-02T21:51:08Z",
+      "matched_queries": [
+        "YouTube"
+      ],
+      "tags": [
+        "video",
+        "youtube"
+      ]
+    },
+    {
+      "item_id": "50752201",
+      "title": "Open dataset of US car insurance minimums by state (NPM, PyPI, CSV)",
+      "url": "https://github.com/insurance-panda/us-auto-insurance-data",
+      "author": "insurancepanda",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T20:45:27Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50751240",
+      "title": "The bigger model failed our prompt-injection tests by refusing to work",
+      "url": "https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html",
+      "author": "Plumbnote",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:34:44Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "content-marketing",
+        "github"
+      ]
+    },
+    {
+      "item_id": "50751174",
+      "title": "A submodule's .git/config could make mcp-server-git run a program",
+      "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+      "author": "YusefSyed",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:30:58Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50750591",
+      "title": "Show HN: Spectrum – A small, fast audio player for Windows",
+      "url": "https://float64co.github.io/spectrum/",
+      "author": "LukeB42",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:50:10Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50750231",
+      "title": "Roberts quasirandom sequences in fixed point",
+      "url": "https://github.com/anael-seghezzi/Maratis-Tiny-C-library/wiki/Roberts-quasirandom-sequences-in-fixed-point",
+      "author": "ibobev",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:25:58Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50750044",
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "author": "birdculture",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:13:44Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749985",
+      "title": "Advent of Code 2026 day 3 as a 4-hyperclique counting problem [pdf]",
+      "url": "https://github.com/chi-feng/square-detection-lean/blob/main/note/note.pdf",
+      "author": "syntaxers",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:10:07Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749974",
+      "title": "Show HN: SiliconScope – Neural Engine and memory bandwidth monitor, no sudo",
+      "url": "https://github.com/kennss/SiliconScope",
+      "author": "kennss",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:09:32Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50749963",
+      "title": "Live 100% offline: Airgap-pqc-audit browser/CLI Post Quantum Codebase Scanner",
+      "url": "https://ricfulop.github.io/airgap-pqc-audit/",
+      "author": "ricfulop",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:09:02Z",
+      "matched_queries": [
+        "GitHub"
+      ],
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "item_id": "50747915",
+      "title": "U.S. quantum security warning could put Bitcoin's math to the test",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "author": "o_nate",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:08:01Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "ai",
+        "crypto",
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50744990",
+      "title": "On Building a Book Discovery Engine, and Why I Shut It Down",
+      "url": "https://stefanoscotto.com/thoughts/onwinkingfigbooks/",
+      "author": "sascotto",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T13:02:46Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50744342",
+      "title": "Show HN: Platform for Crowdfunding Forest Restoration",
+      "url": "https://greenwedge.eco/en",
+      "author": "karl_rikhardych",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T11:55:41Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50741593",
+      "title": "Show HN: Copyable hex palettes for all 12 seasonal color types",
+      "url": "https://seasonalcolorpalette.io/",
+      "author": "gusihao",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T06:34:40Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50739828",
+      "title": "Show HN: TV Remote for iPhone – Control LG/Samsung/Android TV over Wi‑Fi",
+      "url": "https://tvremote.eltacrew.com/",
+      "author": "eltacrew",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T02:15:50Z",
+      "matched_queries": [
+        "SaaS"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "item_id": "50750847",
+      "title": "Today I sent the following note to our team at Coinbase",
+      "url": "https://twitter.com/brian_armstrong/status/2128548577576104301",
+      "author": "tosh",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T19:08:54Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50749934",
+      "title": "Show HN: Progress on running Xcode on Linux using Darling",
+      "url": "https://twitter.com/magheru_san/status/2128542164070338859",
+      "author": "alien_",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T18:06:55Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "social-media",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50748605",
+      "title": "Show HN: Privacy-first scam protection for Chrome",
+      "url": "https://scamshieldapp.ai/",
+      "author": "kjmc0707",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:49:57Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "ai",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50748298",
+      "title": "First AI system-on-chip reduces startup time to 65.7 milliseconds",
+      "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
+      "author": "gmays",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:31:05Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "ai",
+        "semiconductor",
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50748110",
+      "title": "The Weird Thing About San Francisco's Hottest Startups",
+      "url": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/",
+      "author": "jonah",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T16:19:53Z",
+      "matched_queries": [
+        "startup"
+      ],
+      "tags": [
+        "startup"
+      ]
+    },
+    {
+      "item_id": "50745498",
+      "title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
+      "url": "https://hottakechart.com/gallery/en-indie-hackers/",
+      "author": "KingBor",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T13:41:03Z",
+      "matched_queries": [
+        "indie hackers"
+      ],
+      "tags": [
+        "side-business"
+      ]
+    },
+    {
+      "item_id": "50746108",
+      "title": "What a Framer site looks like as an Astro project",
+      "url": "https://pull.page/blog/framer-to-astro-export-what-you-get",
+      "author": "PullPage",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T14:21:21Z",
+      "matched_queries": [
+        "side project"
+      ],
+      "tags": [
+        "content-marketing"
+      ]
+    },
+    {
+      "item_id": "50745484",
+      "title": "Tyding up my side projects",
+      "url": "https://alicegg.tech/2026/11/13/tidy-up",
+      "author": "surprisetalk",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T13:40:16Z",
+      "matched_queries": [
+        "side project"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "50747231",
+      "title": "Show HN: Squidmaps – make web maps without code and publish them instantly",
+      "url": "https://squidmaps.io/",
+      "author": "chriswhong",
+      "points": 1,
+      "comments": 0,
+      "created_at": "2026-12-03T15:29:45Z",
+      "matched_queries": [
+        "no-code"
+      ],
+      "tags": [
+        "no-code"
+      ]
+    }
+  ],
+  "meta": {
+    "query_count": 22,
+    "item_count": 222,
+    "errors": []
+  }
+}
