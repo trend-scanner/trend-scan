@@ -1,34 +1,74 @@
 {
   "source": "polymarket",
   "run_date": "2026-12-04",
-  "snapshot_at": "2026-12-04T06:01:03.235293+09:00",
+  "snapshot_at": "2026-12-04T19:40:03.499580+09:00",
   "items": [
+    {
+      "market_id": "1343228",
+      "title": "Will Bitcoin dip to $5,000 by December 31, 2026?",
+      "slug": "will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
+      "category": null,
+      "volume": 980349.198061,
+      "liquidity": 89521.73434,
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.007
+        },
+        {
+          "name": "No",
+          "price": 0.993
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 8.6,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Bitcoin"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
     {
       "market_id": "608368",
       "title": "Will OpenAI not IPO by December 31, 2026?",
       "slug": "will-openai-not-ipo-by-december-31-2026",
       "url": "https://polymarket.com/event/will-openai-not-ipo-by-december-31-2026",
       "category": null,
-      "volume": 972343.33962,
-      "liquidity": 16359.11907,
+      "volume": 972773.61962,
+      "liquidity": 15911.31175,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.9885
+          "price": 0.9895
         },
         {
           "name": "No",
-          "price": 0.0115
+          "price": 0.0105
         }
       ],
       "tags": [
         "ai"
       ],
       "relevance": {
-        "score": 8.277,
+        "score": 8.268,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -50,26 +90,26 @@
       "slug": "will-ethereum-dip-to-700-by-december-31-2026-from-june-8",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-700-by-december-31-2026-from-june-8",
       "category": null,
-      "volume": 98061.66340800001,
-      "liquidity": 74466.4452,
+      "volume": 98564.776519,
+      "liquidity": 79390.79368,
       "end_date": "2027-01-01T05:00:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0365
+          "price": 0.042
         },
         {
           "name": "No",
-          "price": 0.9635
+          "price": 0.958
         }
       ],
       "tags": [
         "crypto"
       ],
       "relevance": {
-        "score": 7.581,
+        "score": 7.586,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -85,13 +125,53 @@
       }
     },
     {
+      "market_id": "7425149",
+      "title": "Will the price of Bitcoin be above $56,000 on December 5?",
+      "slug": "bitcoin-above-56k-on-december-5-2026",
+      "url": "https://polymarket.com/event/bitcoin-above-56k-on-december-5-2026",
+      "category": null,
+      "volume": 97780.117724,
+      "liquidity": 51423.0957,
+      "end_date": "2026-12-05T17:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.105
+        },
+        {
+          "name": "No",
+          "price": 0.895
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 7.578,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Bitcoin"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
       "market_id": "4170760",
       "title": "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?",
       "slug": "will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec",
       "url": "https://polymarket.com/event/will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec",
       "category": null,
-      "volume": 99102.13038300001,
-      "liquidity": 42026.63722,
+      "volume": 99947.01038300002,
+      "liquidity": 40775.82361,
       "end_date": "2026-12-09T23:59:00Z",
       "active": true,
       "closed": false,
@@ -109,7 +189,7 @@
         "economy"
       ],
       "relevance": {
-        "score": 7.432,
+        "score": 7.415,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -125,71 +205,71 @@
       }
     },
     {
-      "market_id": "7485810",
-      "title": "Israel x Iran ceasefire continues through December 11?",
-      "slug": "israel-x-iran-ceasefire-continues-through-december-11",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-11",
+      "market_id": "2299987",
+      "title": "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?",
+      "slug": "will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
+      "url": "https://polymarket.com/event/will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
       "category": null,
-      "volume": 98272.83127099999,
-      "liquidity": 28065.0207,
-      "end_date": "2026-12-12T04:59:00Z",
+      "volume": 97144.949165,
+      "liquidity": 6103.29741,
+      "end_date": "2027-01-05T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.935
+          "price": 0.0145
         },
         {
           "name": "No",
-          "price": 0.065
+          "price": 0.9855
         }
       ],
       "tags": [
-        "geopolitics"
+        "ai"
       ],
       "relevance": {
-        "score": 7.144,
+        "score": 6.694,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
         ],
         "matched_keywords": [
-          "ceasefire"
+          "OpenAI"
         ],
         "excluded_keywords": [],
         "strategy_tags": [
-          "geopolitics"
+          "ai"
         ],
         "high_volume_fallback": false
       }
     },
     {
-      "market_id": "7454235",
-      "title": "Will the price of Bitcoin be above $58,000 on December 6?",
-      "slug": "bitcoin-above-58k-on-december-6-2026",
-      "url": "https://polymarket.com/event/bitcoin-above-58k-on-december-6-2026",
+      "market_id": "7537896",
+      "title": "Will the price of Bitcoin be above $52,000 on December 9?",
+      "slug": "bitcoin-above-52k-on-december-9-2026",
+      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-9-2026",
       "category": null,
-      "volume": 9817.044242,
-      "liquidity": 43065.4256,
-      "end_date": "2026-12-06T17:00:00Z",
+      "volume": 9832.432318,
+      "liquidity": 46034.87061,
+      "end_date": "2026-12-09T17:00:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.095
+          "price": 0.4655
         },
         {
           "name": "No",
-          "price": 0.905
+          "price": 0.5345
         }
       ],
       "tags": [
         "crypto"
       ],
       "relevance": {
-        "score": 6.559,
+        "score": 6.619,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -205,24 +285,64 @@
       }
     },
     {
+      "market_id": "7485809",
+      "title": "Israel x Iran ceasefire continues through December 25?",
+      "slug": "israel-x-iran-ceasefire-continues-through-december-25",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-25",
+      "category": null,
+      "volume": 9936.503943999998,
+      "liquidity": 43492.011,
+      "end_date": "2026-12-26T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.825
+        },
+        {
+          "name": "No",
+          "price": 0.175
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 6.569,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "ceasefire"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
       "market_id": "5785093",
       "title": "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?",
       "slug": "will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting",
       "url": "https://polymarket.com/event/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting",
       "category": null,
       "volume": 9715.531059000003,
-      "liquidity": 5254.95852,
+      "liquidity": 4930.92819,
       "end_date": "2026-12-18T00:00:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0185
+          "price": 0.0175
         },
         {
           "name": "No",
-          "price": 0.9815
+          "price": 0.9825
         }
       ],
       "tags": [
@@ -230,7 +350,7 @@
         "regulation"
       ],
       "relevance": {
-        "score": 6.052,
+        "score": 6.046,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -247,53 +367,13 @@
       }
     },
     {
-      "market_id": "3365660",
-      "title": "Will fewer than 5 tropical cyclones make landfall in China during 2026?",
-      "slug": "will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
-      "url": "https://polymarket.com/event/will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
-      "category": null,
-      "volume": 9716.055406,
-      "liquidity": 3403.33654,
-      "end_date": "2027-06-30T23:59:00Z",
-      "active": true,
-      "closed": false,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0045
-        },
-        {
-          "name": "No",
-          "price": 0.9955
-        }
-      ],
-      "tags": [
-        "geopolitics"
-      ],
-      "relevance": {
-        "score": 5.765,
-        "reasons": [
-          "watchlist_keyword",
-          "strategy_tag"
-        ],
-        "matched_keywords": [
-          "China"
-        ],
-        "excluded_keywords": [],
-        "strategy_tags": [
-          "geopolitics"
-        ],
-        "high_volume_fallback": false
-      }
-    },
-    {
       "market_id": "1370617",
       "title": "Will Z.ai be the first company to have an AI model hit 1550 on Chatbot Arena in 2026?",
       "slug": "will-zai-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
       "url": "https://polymarket.com/event/will-zai-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
       "category": null,
       "volume": 9957.936713999998,
-      "liquidity": 3077.54121,
+      "liquidity": 3387.51823,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
@@ -311,7 +391,7 @@
         "ai"
       ],
       "relevance": {
-        "score": 5.761,
+        "score": 5.767,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -327,31 +407,71 @@
       }
     },
     {
+      "market_id": "3365660",
+      "title": "Will fewer than 5 tropical cyclones make landfall in China during 2026?",
+      "slug": "will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "url": "https://polymarket.com/event/will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "category": null,
+      "volume": 9716.055406,
+      "liquidity": 3352.44754,
+      "end_date": "2027-06-30T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0045
+        },
+        {
+          "name": "No",
+          "price": 0.9955
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 5.764,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
       "market_id": "7326924",
       "title": "Will NVIDIA close below its pre-Jensen return closing low by December 4, 2026?",
       "slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-4-2026",
       "url": "https://polymarket.com/event/will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-4-2026",
       "category": null,
-      "volume": 9754.096786,
-      "liquidity": 2943.71012,
+      "volume": 9754.096785999998,
+      "liquidity": 3051.4121,
       "end_date": "2026-12-05T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.018
+          "price": 0.0075
         },
         {
           "name": "No",
-          "price": 0.982
+          "price": 0.9925
         }
       ],
       "tags": [
         "semiconductor"
       ],
       "relevance": {
-        "score": 5.756,
+        "score": 5.759,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -372,26 +492,26 @@
       "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
       "url": "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
       "category": null,
-      "volume": 9882.592007,
-      "liquidity": 2810.88219,
+      "volume": 9930.202007000002,
+      "liquidity": 2739.93156,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0255
+          "price": 0.0225
         },
         {
           "name": "No",
-          "price": 0.9745
+          "price": 0.9775
         }
       ],
       "tags": [
         "ai"
       ],
       "relevance": {
-        "score": 5.755,
+        "score": 5.754,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -412,26 +532,26 @@
       "slug": "will-openai-launch-a-token-before-2027",
       "url": "https://polymarket.com/event/will-openai-launch-a-token-before-2027",
       "category": null,
-      "volume": 9732.092189999998,
-      "liquidity": 613.71609,
+      "volume": 9752.092189999998,
+      "liquidity": 799.22813,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0395
+          "price": 0.038
         },
         {
           "name": "No",
-          "price": 0.9605
+          "price": 0.962
         }
       ],
       "tags": [
         "ai"
       ],
       "relevance": {
-        "score": 5.71,
+        "score": 5.714,
         "reasons": [
           "watchlist_keyword",
           "strategy_tag"
@@ -453,7 +573,7 @@
       "url": "https://polymarket.com/event/will-ouras-market-cap-be-between-10b-and-12pt5b-at-market-close-on-ipo-day",
       "category": null,
       "volume": 97582.711893,
-      "liquidity": 4032.32018,
+      "liquidity": 5301.22967,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
@@ -469,7 +589,7 @@
       ],
       "tags": [],
       "relevance": {
-        "score": 4.906,
+        "score": 4.932,
         "reasons": [
           "watchlist_keyword"
         ],
@@ -487,8 +607,8 @@
       "slug": "putin-out-as-president-of-russia-by-june-30-2027",
       "url": "https://polymarket.com/event/putin-out-as-president-of-russia-by-june-30-2027",
       "category": null,
-      "volume": 978906.2567440002,
-      "liquidity": 160556.8071,
+      "volume": 981165.6800790001,
+      "liquidity": 151891.1613,
       "end_date": "2027-07-01T03:59:00Z",
       "active": true,
       "closed": false,
@@ -524,29 +644,66 @@
       "slug": "will-elizabeth-holmes-be-the-1-searched-person-on-google-this-year-20260717214426302",
       "url": "https://polymarket.com/event/will-elizabeth-holmes-be-the-1-searched-person-on-google-this-year-20260717214426302",
       "category": null,
-      "volume": 9761.053334,
-      "liquidity": 10125.15153,
+      "volume": 9781.053334,
+      "liquidity": 6760.50634,
       "end_date": "2026-12-31T00:00:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0015
+          "price": 0.0005
         },
         {
           "name": "No",
-          "price": 0.9985
+          "price": 0.9995
         }
       ],
       "tags": [],
       "relevance": {
-        "score": 4.15,
+        "score": 4.083,
         "reasons": [
           "watchlist_keyword"
         ],
         "matched_keywords": [
           "Google"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6390706",
+      "title": "Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?",
+      "slug": "will-us-gdp-growth-in-q4-2026-be-between-1pt5pct-and-2pt0pct",
+      "url": "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-between-1pt5pct-and-2pt0pct",
+      "category": null,
+      "volume": 9777.625023,
+      "liquidity": 3501.84094,
+      "end_date": "2027-01-29T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.131
+        },
+        {
+          "name": "No",
+          "price": 0.869
+        }
+      ],
+      "tags": [
+        "marketing"
+      ],
+      "relevance": {
+        "score": 4.018,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "GDP"
         ],
         "excluded_keywords": [],
         "strategy_tags": [],
@@ -560,23 +717,23 @@
       "url": "https://polymarket.com/event/will-conor-mcgregor-rank-in-googles-top-5-most-searched-athletes-of-2026",
       "category": null,
       "volume": 9864.743321999998,
-      "liquidity": 934.8817,
+      "liquidity": 1124.5991,
       "end_date": "2026-12-31T23:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.17
+          "price": 0.165
         },
         {
           "name": "No",
-          "price": 0.83
+          "price": 0.835
         }
       ],
       "tags": [],
       "relevance": {
-        "score": 3.967,
+        "score": 3.971,
         "reasons": [
           "watchlist_keyword"
         ],
@@ -595,58 +752,23 @@
       "url": "https://polymarket.com/event/will-canada-have-the-highest-unemployment-rate-since-2016-this-year",
       "category": null,
       "volume": 9841.212371999996,
-      "liquidity": 666.36013,
+      "liquidity": 656.50361,
       "end_date": "2027-02-16T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.064
+          "price": 0.063
         },
         {
           "name": "No",
-          "price": 0.936
+          "price": 0.937
         }
       ],
       "tags": [],
       "relevance": {
         "score": 3.962,
-        "reasons": [
-          "watchlist_keyword"
-        ],
-        "matched_keywords": [
-          "unemployment"
-        ],
-        "excluded_keywords": [],
-        "strategy_tags": [],
-        "high_volume_fallback": false
-      }
-    },
-    {
-      "market_id": "6992444",
-      "title": "Will Canada’s November 2026 unemployment rate be ≤6.4%?",
-      "slug": "will-canadas-november-2026-unemployment-rate-be-6pt4",
-      "url": "https://polymarket.com/event/will-canadas-november-2026-unemployment-rate-be-6pt4",
-      "category": null,
-      "volume": 9732.215508,
-      "liquidity": 686.01953,
-      "end_date": "2026-12-04T13:30:00Z",
-      "active": true,
-      "closed": false,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0895
-        },
-        {
-          "name": "No",
-          "price": 0.9105
-        }
-      ],
-      "tags": [],
-      "relevance": {
-        "score": 3.961,
         "reasons": [
           "watchlist_keyword"
         ],
@@ -665,25 +787,25 @@
       "url": "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027",
       "category": null,
       "volume": 98770.875379,
-      "liquidity": 8054.3567,
+      "liquidity": 10232.4674,
       "end_date": "2027-04-01T03:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.145
+          "price": 0.12
         },
         {
           "name": "No",
-          "price": 0.855
+          "price": 0.88
         }
       ],
       "tags": [
         "geopolitics"
       ],
       "relevance": {
-        "score": 2.899,
+        "score": 2.942,
         "reasons": [
           "strategy_tag"
         ],
@@ -702,25 +824,25 @@
       "url": "https://polymarket.com/event/will-russia-capture-all-of-drobysheve-by-december-31",
       "category": null,
       "volume": 98352.18658600003,
-      "liquidity": 3889.1029,
+      "liquidity": 2985.24436,
       "end_date": "2027-01-01T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.014
+          "price": 0.0155
         },
         {
           "name": "No",
-          "price": 0.986
+          "price": 0.9845
         }
       ],
       "tags": [
         "geopolitics"
       ],
       "relevance": {
-        "score": 2.811,
+        "score": 2.793,
         "reasons": [
           "strategy_tag"
         ],
@@ -738,8 +860,8 @@
       "slug": "will-the-bank-of-russia-announce-a-50-bps-increase-at-the-december-2026-meeting",
       "url": "https://polymarket.com/event/will-the-bank-of-russia-announce-a-50-bps-increase-at-the-december-2026-meeting",
       "category": null,
-      "volume": 9840.528917000001,
-      "liquidity": 17097.15125,
+      "volume": 9845.528917,
+      "liquidity": 18545.76735,
       "end_date": "2026-12-18T23:59:00Z",
       "active": true,
       "closed": false,
@@ -757,7 +879,7 @@
         "geopolitics"
       ],
       "relevance": {
-        "score": 2.19,
+        "score": 2.219,
         "reasons": [
           "strategy_tag"
         ],
@@ -776,25 +898,25 @@
       "url": "https://polymarket.com/event/will-russia-enter-sloviansk-by-december-31-2027",
       "category": null,
       "volume": 9847.930758,
-      "liquidity": 8667.1235,
+      "liquidity": 8784.7761,
       "end_date": "2028-01-01T04:59:00Z",
       "active": true,
       "closed": false,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.42
+          "price": 0.425
         },
         {
           "name": "No",
-          "price": 0.58
+          "price": 0.575
         }
       ],
       "tags": [
         "geopolitics"
       ],
       "relevance": {
-        "score": 2.022,
+        "score": 2.024,
         "reasons": [
           "strategy_tag"
         ],
@@ -813,7 +935,7 @@
       "url": "https://polymarket.com/event/will-mrbeasts-next-video-get-60-70m-views-on-week-1-20261125",
       "category": null,
       "volume": 9983.913521999999,
-      "liquidity": 5639.55692,
+      "liquidity": 5723.08751,
       "end_date": "2026-12-07T04:59:00Z",
       "active": true,
       "closed": false,
@@ -831,7 +953,7 @@
         "video"
       ],
       "relevance": {
-        "score": 1.963,
+        "score": 1.964,
         "reasons": [
           "strategy_tag"
         ],
@@ -845,7 +967,7 @@
     }
   ],
   "meta": {
-    "market_count": 22,
+    "market_count": 25,
     "fetched_market_count": 500,
     "target_count": 60,
     "errors": [],

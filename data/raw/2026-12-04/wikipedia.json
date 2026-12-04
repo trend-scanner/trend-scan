@@ -1,27 +1,15 @@
 {
   "source": "wikipedia",
   "run_date": "2026-12-04",
-  "snapshot_at": "2026-12-04T05:59:26.901126+09:00",
+  "snapshot_at": "2026-12-04T19:38:01.510174+09:00",
   "items": [
-    {
-      "page_title": "E-commerce",
-      "original_title": "E-commerce",
-      "project": "en.wikipedia.org",
-      "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 211705,
-      "tags": [
-        "ecommerce",
-        "side-business"
-      ]
-    },
     {
       "page_title": "ChatGPT",
       "original_title": "ChatGPT",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 93333,
+      "observed_date": "2026-12-03",
+      "views": 63801,
       "tags": [
         "ai",
         "llm"
@@ -32,10 +20,22 @@
       "original_title": "YouTube",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 86529,
+      "observed_date": "2026-12-03",
+      "views": 58723,
       "tags": [
         "youtube"
+      ]
+    },
+    {
+      "page_title": "E-commerce",
+      "original_title": "E-commerce",
+      "project": "en.wikipedia.org",
+      "region": "global",
+      "observed_date": "2026-12-03",
+      "views": 44818,
+      "tags": [
+        "ecommerce",
+        "side-business"
       ]
     },
     {
@@ -43,8 +43,8 @@
       "original_title": "Artificial intelligence",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 28737,
+      "observed_date": "2026-12-03",
+      "views": 29596,
       "tags": [
         "ai"
       ]
@@ -54,8 +54,8 @@
       "original_title": "OpenAI",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 12425,
+      "observed_date": "2026-12-03",
+      "views": 10306,
       "tags": [
         "ai",
         "openai"
@@ -66,8 +66,8 @@
       "original_title": "TikTok",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 12055,
+      "observed_date": "2026-12-03",
+      "views": 8844,
       "tags": [
         "video"
       ]
@@ -77,23 +77,10 @@
       "original_title": "Large language model",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 7766,
+      "observed_date": "2026-12-03",
+      "views": 6739,
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "page_title": "Search engine optimization",
-      "original_title": "Search engine optimization",
-      "project": "en.wikipedia.org",
-      "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 4865,
-      "tags": [
-        "content-marketing",
-        "search",
-        "seo"
       ]
     },
     {
@@ -101,10 +88,23 @@
       "original_title": "Cryptocurrency",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 4005,
+      "observed_date": "2026-12-03",
+      "views": 4435,
       "tags": [
         "crypto"
+      ]
+    },
+    {
+      "page_title": "Search engine optimization",
+      "original_title": "Search engine optimization",
+      "project": "en.wikipedia.org",
+      "region": "global",
+      "observed_date": "2026-12-03",
+      "views": 4426,
+      "tags": [
+        "content-marketing",
+        "search",
+        "seo"
       ]
     },
     {
@@ -112,22 +112,10 @@
       "original_title": "YouTube",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 3261,
+      "observed_date": "2026-12-03",
+      "views": 3452,
       "tags": [
         "youtube"
-      ]
-    },
-    {
-      "page_title": "Affiliate marketing",
-      "original_title": "Affiliate marketing",
-      "project": "en.wikipedia.org",
-      "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 2687,
-      "tags": [
-        "affiliate",
-        "side-business"
       ]
     },
     {
@@ -135,8 +123,8 @@
       "original_title": "Digital marketing",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 2595,
+      "observed_date": "2026-12-03",
+      "views": 3020,
       "tags": [
         "content-marketing",
         "marketing"
@@ -147,8 +135,8 @@
       "original_title": "ChatGPT",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 2101,
+      "observed_date": "2026-12-03",
+      "views": 2172,
       "tags": [
         "ai",
         "llm"
@@ -159,10 +147,22 @@
       "original_title": "Inflation",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 1492,
+      "observed_date": "2026-12-03",
+      "views": 1665,
       "tags": [
         "inflation"
+      ]
+    },
+    {
+      "page_title": "Affiliate marketing",
+      "original_title": "Affiliate marketing",
+      "project": "en.wikipedia.org",
+      "region": "global",
+      "observed_date": "2026-12-03",
+      "views": 1478,
+      "tags": [
+        "affiliate",
+        "side-business"
       ]
     },
     {
@@ -170,8 +170,8 @@
       "original_title": "人工知能",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 1331,
+      "observed_date": "2026-12-03",
+      "views": 1140,
       "tags": [
         "ai"
       ]
@@ -181,8 +181,8 @@
       "original_title": "Social media marketing",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 1055,
+      "observed_date": "2026-12-03",
+      "views": 1037,
       "tags": [
         "marketing",
         "social-media"
@@ -193,8 +193,8 @@
       "original_title": "Prediction market",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 611,
+      "observed_date": "2026-12-03",
+      "views": 718,
       "tags": [
         "prediction-markets"
       ]
@@ -204,8 +204,8 @@
       "original_title": "Newsletter",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 595,
+      "observed_date": "2026-12-03",
+      "views": 506,
       "tags": [
         "content-marketing",
         "newsletter"
@@ -216,8 +216,8 @@
       "original_title": "大規模言語モデル",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 372,
+      "observed_date": "2026-12-03",
+      "views": 420,
       "tags": [
         "ai",
         "llm"
@@ -228,8 +228,8 @@
       "original_title": "Creator economy",
       "project": "en.wikipedia.org",
       "region": "global",
-      "observed_date": "2026-12-02",
-      "views": 220,
+      "observed_date": "2026-12-03",
+      "views": 191,
       "tags": [
         "creator-economy",
         "side-business"
@@ -240,8 +240,8 @@
       "original_title": "円相場",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 121,
+      "observed_date": "2026-12-03",
+      "views": 141,
       "tags": [
         "economy"
       ]
@@ -251,21 +251,10 @@
       "original_title": "防災",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 89,
+      "observed_date": "2026-12-03",
+      "views": 95,
       "tags": [
         "resilience"
-      ]
-    },
-    {
-      "page_title": "副業",
-      "original_title": "副業",
-      "project": "ja.wikipedia.org",
-      "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 40,
-      "tags": [
-        "side-business"
       ]
     },
     {
@@ -273,10 +262,21 @@
       "original_title": "物価",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
-      "views": 39,
+      "observed_date": "2026-12-03",
+      "views": 41,
       "tags": [
         "inflation"
+      ]
+    },
+    {
+      "page_title": "副業",
+      "original_title": "副業",
+      "project": "ja.wikipedia.org",
+      "region": "jp",
+      "observed_date": "2026-12-03",
+      "views": 41,
+      "tags": [
+        "side-business"
       ]
     },
     {
@@ -284,7 +284,7 @@
       "original_title": "備蓄",
       "project": "ja.wikipedia.org",
       "region": "jp",
-      "observed_date": "2026-12-02",
+      "observed_date": "2026-12-03",
       "views": 10,
       "tags": [
         "resilience"
@@ -294,15 +294,9 @@
   "meta": {
     "page_count": 25,
     "item_count": 25,
-    "observed_date": "2026-12-02",
-    "observed_lag_days": 2,
+    "observed_date": "2026-12-03",
+    "observed_lag_days": 1,
     "errors": [],
-    "warnings": [
-      {
-        "title": "Artificial_intelligence",
-        "observed_date": "2026-12-03",
-        "warning": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/all-agents/Artificial_intelligence/daily/20261203/20261203"
-      }
-    ]
+    "warnings": []
   }
 }
