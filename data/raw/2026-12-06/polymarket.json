@@ -1,0 +1,1093 @@
+{
+  "source": "polymarket",
+  "run_date": "2026-12-06",
+  "snapshot_at": "2026-12-06T11:16:03.229811+09:00",
+  "items": [
+    {
+      "market_id": "608368",
+      "title": "Will OpenAI not IPO by December 31, 2026?",
+      "slug": "will-openai-not-ipo-by-december-31-2026",
+      "url": "https://polymarket.com/event/will-openai-not-ipo-by-december-31-2026",
+      "category": null,
+      "volume": 974451.6796199998,
+      "liquidity": 14378.28185,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.989
+        },
+        {
+          "name": "No",
+          "price": 0.011
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 8.238,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "OpenAI",
+          "IPO"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6322993",
+      "title": "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?",
+      "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+      "category": null,
+      "volume": 99249.28105500001,
+      "liquidity": 58144.00272,
+      "end_date": "2027-03-18T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0125
+        },
+        {
+          "name": "No",
+          "price": 0.9875
+        }
+      ],
+      "tags": [
+        "economy"
+      ],
+      "relevance": {
+        "score": 7.942,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "interest rates",
+          "Fed"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "economy"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7483137",
+      "title": "Will TIME’s 2026 Person of the Year fall under Tech / AI / Space?",
+      "slug": "will-times-2026-person-of-the-year-fall-under-tech-ai-space",
+      "url": "https://polymarket.com/event/will-times-2026-person-of-the-year-fall-under-tech-ai-space",
+      "category": null,
+      "volume": 98891.506255,
+      "liquidity": 82044.3229,
+      "end_date": "2027-02-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.155
+        },
+        {
+          "name": "No",
+          "price": 0.845
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 7.589,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7477754",
+      "title": "Will the price of Bitcoin be above $50,000 on December 7?",
+      "slug": "bitcoin-above-50k-on-december-7-2026",
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-7-2026",
+      "category": null,
+      "volume": 98699.428112,
+      "liquidity": 46663.77172,
+      "end_date": "2026-12-07T17:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0585
+        },
+        {
+          "name": "No",
+          "price": 0.9415
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 7.52,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Bitcoin"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7477753",
+      "title": "Will the price of Bitcoin be above $48,000 on December 7?",
+      "slug": "bitcoin-above-48k-on-december-7-2026",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-7-2026",
+      "category": null,
+      "volume": 99400.926526,
+      "liquidity": 42329.06346,
+      "end_date": "2026-12-07T17:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.1315
+        },
+        {
+          "name": "No",
+          "price": 0.8685
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 7.441,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Bitcoin"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5727014",
+      "title": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+      "category": null,
+      "volume": 98437.247353,
+      "liquidity": 22388.5663,
+      "end_date": "2026-12-17T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.775
+        },
+        {
+          "name": "No",
+          "price": 0.225
+        }
+      ],
+      "tags": [
+        "economy"
+      ],
+      "relevance": {
+        "score": 7.032,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "interest rates"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "economy"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2299987",
+      "title": "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?",
+      "slug": "will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
+      "url": "https://polymarket.com/event/will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
+      "category": null,
+      "volume": 97154.949165,
+      "liquidity": 9322.88197,
+      "end_date": "2027-01-05T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0105
+        },
+        {
+          "name": "No",
+          "price": 0.9895
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 6.758,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "OpenAI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6530735",
+      "title": "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026?",
+      "slug": "will-google-have-the-best-ai-model-on-livebench-coding-at-the-end-of-december-2026",
+      "url": "https://polymarket.com/event/will-google-have-the-best-ai-model-on-livebench-coding-at-the-end-of-december-2026",
+      "category": null,
+      "volume": 9984.210356,
+      "liquidity": 6914.63921,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.254
+        },
+        {
+          "name": "No",
+          "price": 0.746
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 6.188,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI",
+          "Google"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5785093",
+      "title": "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?",
+      "slug": "will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting",
+      "url": "https://polymarket.com/event/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting",
+      "category": null,
+      "volume": 9715.531059000003,
+      "liquidity": 4388.90124,
+      "end_date": "2026-12-18T00:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0155
+        },
+        {
+          "name": "No",
+          "price": 0.9845
+        }
+      ],
+      "tags": [
+        "economy",
+        "regulation"
+      ],
+      "relevance": {
+        "score": 6.035,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "interest rate"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "economy",
+          "regulation"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7404177",
+      "title": "Will Shi Taifeng be a member of China’s 21st Politburo Standing Committee?",
+      "slug": "will-shi-taifeng-be-a-member-of-chinas-21st-politburo-standing-committee",
+      "url": "https://polymarket.com/event/will-shi-taifeng-be-a-member-of-chinas-21st-politburo-standing-committee",
+      "category": null,
+      "volume": 9912.544999,
+      "liquidity": 8474.7446,
+      "end_date": "2028-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.175
+        },
+        {
+          "name": "No",
+          "price": 0.825
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 5.869,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6949189",
+      "title": "Will Z.ai have the best AI model on December 15, 2026?",
+      "slug": "will-zptai-have-the-best-ai-model-on-december-15-2026",
+      "url": "https://polymarket.com/event/will-zptai-have-the-best-ai-model-on-december-15-2026",
+      "category": null,
+      "volume": 9788.6745,
+      "liquidity": 7569.37499,
+      "end_date": "2026-12-16T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0015
+        },
+        {
+          "name": "No",
+          "price": 0.9985
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.849,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6949184",
+      "title": "Will Alibaba have the best AI model on December 15, 2026?",
+      "slug": "will-alibaba-have-the-best-ai-model-on-december-15-2026",
+      "url": "https://polymarket.com/event/will-alibaba-have-the-best-ai-model-on-december-15-2026",
+      "category": null,
+      "volume": 9965.682,
+      "liquidity": 7333.32313,
+      "end_date": "2026-12-16T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0015
+        },
+        {
+          "name": "No",
+          "price": 0.9985
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.846,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1370549",
+      "title": "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?",
+      "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
+      "url": "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
+      "category": null,
+      "volume": 9930.202007,
+      "liquidity": 4576.39366,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0215
+        },
+        {
+          "name": "No",
+          "price": 0.9785
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.791,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1370617",
+      "title": "Will Z.ai be the first company to have an AI model hit 1550 on Chatbot Arena in 2026?",
+      "slug": "will-zai-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+      "url": "https://polymarket.com/event/will-zai-be-the-first-company-to-have-an-ai-model-hit-1550-on-chatbot-arena-in-2026",
+      "category": null,
+      "volume": 9957.936713999998,
+      "liquidity": 3206.38102,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0005
+        },
+        {
+          "name": "No",
+          "price": 0.9995
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.764,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "3365660",
+      "title": "Will fewer than 5 tropical cyclones make landfall in China during 2026?",
+      "slug": "will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "url": "https://polymarket.com/event/will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "category": null,
+      "volume": 9725.695405999999,
+      "liquidity": 3167.95107,
+      "end_date": "2027-06-30T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0045
+        },
+        {
+          "name": "No",
+          "price": 0.9955
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 5.761,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "676843",
+      "title": "Will OpenAI launch a token before 2027?",
+      "slug": "will-openai-launch-a-token-before-2027",
+      "url": "https://polymarket.com/event/will-openai-launch-a-token-before-2027",
+      "category": null,
+      "volume": 9752.092189999998,
+      "liquidity": 673.08293,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.041
+        },
+        {
+          "name": "No",
+          "price": 0.959
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.711,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "OpenAI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2324606",
+      "title": "Will Oura's market cap be between $10B and $12.5B at market close on IPO day?",
+      "slug": "will-ouras-market-cap-be-between-10b-and-12pt5b-at-market-close-on-ipo-day",
+      "url": "https://polymarket.com/event/will-ouras-market-cap-be-between-10b-and-12pt5b-at-market-close-on-ipo-day",
+      "category": null,
+      "volume": 97582.711893,
+      "liquidity": 4347.87042,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.009
+        },
+        {
+          "name": "No",
+          "price": 0.991
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 4.913,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "IPO"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "4713962",
+      "title": "Russia military action against an EU country by December 31, 2026?",
+      "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
+      "category": null,
+      "volume": 994013.18273,
+      "liquidity": 36193.6466,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.487
+        },
+        {
+          "name": "No",
+          "price": 0.513
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 4.474,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1215431",
+      "title": "Will UK annual GDP growth in 2026 be between 2% and 3%?",
+      "slug": "will-uk-annual-gdp-growth-in-2026-be-between-2-and-3",
+      "url": "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3",
+      "category": null,
+      "volume": 9797.722056,
+      "liquidity": 3057.71658,
+      "end_date": "2027-02-12T00:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.024
+        },
+        {
+          "name": "No",
+          "price": 0.976
+        }
+      ],
+      "tags": [
+        "marketing"
+      ],
+      "relevance": {
+        "score": 4.009,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "GDP"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6390706",
+      "title": "Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?",
+      "slug": "will-us-gdp-growth-in-q4-2026-be-between-1pt5pct-and-2pt0pct",
+      "url": "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-between-1pt5pct-and-2pt0pct",
+      "category": null,
+      "volume": 9845.805023,
+      "liquidity": 2321.18998,
+      "end_date": "2027-01-29T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.1335
+        },
+        {
+          "name": "No",
+          "price": 0.8665
+        }
+      ],
+      "tags": [
+        "marketing"
+      ],
+      "relevance": {
+        "score": 3.995,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "GDP"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2977657",
+      "title": "Will Zendaya be the #1 searched actor on Google this year?",
+      "slug": "will-zendaya-be-the-1-searched-actor-on-google-this-year-20260717224316133",
+      "url": "https://polymarket.com/event/will-zendaya-be-the-1-searched-actor-on-google-this-year-20260717224316133",
+      "category": null,
+      "volume": 9748.158077,
+      "liquidity": 1465.82426,
+      "end_date": "2027-04-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0025
+        },
+        {
+          "name": "No",
+          "price": 0.9975
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 3.977,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "Google"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6390705",
+      "title": "Will US GDP growth in Q4 2026 be less than 1.5%?",
+      "slug": "will-us-gdp-growth-in-q4-2026-be-less-than-1pt5pct",
+      "url": "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-less-than-1pt5pct",
+      "category": null,
+      "volume": 9884.394168,
+      "liquidity": 1047.6166,
+      "end_date": "2027-01-29T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.095
+        },
+        {
+          "name": "No",
+          "price": 0.905
+        }
+      ],
+      "tags": [
+        "marketing"
+      ],
+      "relevance": {
+        "score": 3.97,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "GDP"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "4425470",
+      "title": "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026?",
+      "slug": "will-conor-mcgregor-rank-in-googles-top-5-most-searched-athletes-of-2026",
+      "url": "https://polymarket.com/event/will-conor-mcgregor-rank-in-googles-top-5-most-searched-athletes-of-2026",
+      "category": null,
+      "volume": 9864.743321999998,
+      "liquidity": 908.2003,
+      "end_date": "2026-12-31T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.115
+        },
+        {
+          "name": "No",
+          "price": 0.885
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 3.967,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "Google"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1294672",
+      "title": "Will Canada have the highest unemployment rate since 2016 this year?",
+      "slug": "will-canada-have-the-highest-unemployment-rate-since-2016-this-year",
+      "url": "https://polymarket.com/event/will-canada-have-the-highest-unemployment-rate-since-2016-this-year",
+      "category": null,
+      "volume": 9846.212372,
+      "liquidity": 633.04841,
+      "end_date": "2027-02-16T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.034
+        },
+        {
+          "name": "No",
+          "price": 0.966
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 3.961,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "unemployment"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7001733",
+      "title": "Will South Korea's SA Unemployment Rate increase between October and November 2026?",
+      "slug": "will-south-koreas-sa-unemployment-rate-increase-between-october-and-november-2026",
+      "url": "https://polymarket.com/event/will-south-koreas-sa-unemployment-rate-increase-between-october-and-november-2026",
+      "category": null,
+      "volume": 9743.606495999999,
+      "liquidity": 275.161,
+      "end_date": "2026-12-16T00:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.46
+        },
+        {
+          "name": "No",
+          "price": 0.54
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 3.953,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "unemployment"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5605529",
+      "title": "Will Russia capture Orikhiv by March 31, 2027?",
+      "slug": "will-russia-capture-orikhiv-by-march-31-2027",
+      "url": "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027",
+      "category": null,
+      "volume": 98770.875379,
+      "liquidity": 7773.6821,
+      "end_date": "2027-04-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.12
+        },
+        {
+          "name": "No",
+          "price": 0.88
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.893,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2677097",
+      "title": "Will Russia capture all of Drobysheve by December 31?",
+      "slug": "will-russia-capture-all-of-drobysheve-by-december-31",
+      "url": "https://polymarket.com/event/will-russia-capture-all-of-drobysheve-by-december-31",
+      "category": null,
+      "volume": 98352.18658600003,
+      "liquidity": 4968.68464,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0135
+        },
+        {
+          "name": "No",
+          "price": 0.9865
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.833,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "4570990",
+      "title": "Will the Bank of Russia announce a 50+ bps increase at the December 2026 meeting?",
+      "slug": "will-the-bank-of-russia-announce-a-50-bps-increase-at-the-december-2026-meeting",
+      "url": "https://polymarket.com/event/will-the-bank-of-russia-announce-a-50-bps-increase-at-the-december-2026-meeting",
+      "category": null,
+      "volume": 9845.528917000001,
+      "liquidity": 10322.45834,
+      "end_date": "2026-12-18T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.008
+        },
+        {
+          "name": "No",
+          "price": 0.992
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.055,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    }
+  ],
+  "meta": {
+    "market_count": 28,
+    "fetched_market_count": 500,
+    "target_count": 60,
+    "errors": [],
+    "warnings": []
+  }
+}
