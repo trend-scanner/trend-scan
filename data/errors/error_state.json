@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": {
     "rss:error:jetro-biznews": {
       "source": "rss",
@@ -7,8 +7,8 @@
       "detail_id": "jetro-biznews",
       "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/biznews.xml",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "consecutive_days": 5
+      "last_seen": "2026-12-07",
+      "consecutive_days": 6
     },
     "rss:error:jetro-news": {
       "source": "rss",
@@ -16,8 +16,8 @@
       "detail_id": "jetro-news",
       "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/news.xml",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "consecutive_days": 5
+      "last_seen": "2026-12-07",
+      "consecutive_days": 6
     },
     "rss:error:microsoft-ai": {
       "source": "rss",
@@ -25,8 +25,8 @@
       "detail_id": "microsoft-ai",
       "message": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-06",
-      "consecutive_days": 179
+      "last_seen": "2026-12-07",
+      "consecutive_days": 180
     }
   },
   "resolved": [],
