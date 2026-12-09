@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-09",
+  "entries": [
+    {
+      "key": "rss:error:microsoft-ai",
+      "date": "2026-12-09",
+      "source": "rss",
+      "level": "error",
+      "detail_id": "microsoft-ai",
+      "message": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
+      "raw": {
+        "source_id": "microsoft-ai",
+        "error": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/"
+      }
+    },
+    {
+      "key": "rss:error:jetro-news",
+      "date": "2026-12-09",
+      "source": "rss",
+      "level": "error",
+      "detail_id": "jetro-news",
+      "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/news.xml",
+      "raw": {
+        "source_id": "jetro-news",
+        "error": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/news.xml"
+      }
+    },
+    {
+      "key": "rss:error:jetro-biznews",
+      "date": "2026-12-09",
+      "source": "rss",
+      "level": "error",
+      "detail_id": "jetro-biznews",
+      "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/biznews.xml",
+      "raw": {
+        "source_id": "jetro-biznews",
+        "error": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/biznews.xml"
+      }
+    }
+  ],
+  "summary": {
+    "entry_count": 3,
+    "by_level": {
+      "error": 3
+    },
+    "by_source": {
+      "rss": 3
+    },
+    "continuous_failures": [
+      {
+        "key": "rss:error:jetro-biznews",
+        "source": "rss",
+        "level": "error",
+        "detail_id": "jetro-biznews",
+        "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/biznews.xml",
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-09",
+        "consecutive_days": 8
+      },
+      {
+        "key": "rss:error:jetro-news",
+        "source": "rss",
+        "level": "error",
+        "detail_id": "jetro-news",
+        "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/news.xml",
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-09",
+        "consecutive_days": 8
+      },
+      {
+        "key": "rss:error:microsoft-ai",
+        "source": "rss",
+        "level": "error",
+        "detail_id": "microsoft-ai",
+        "message": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
+        "first_seen": "2026-06-11",
+        "last_seen": "2026-12-09",
+        "consecutive_days": 182
+      }
+    ]
+  }
+}
