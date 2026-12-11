@@ -1,43 +1,44 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": {
-    "rss:error:jetro-biznews": {
-      "source": "rss",
-      "level": "error",
-      "detail_id": "jetro-biznews",
-      "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/biznews.xml",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
-      "consecutive_days": 9
-    },
-    "rss:error:jetro-news": {
-      "source": "rss",
-      "level": "error",
-      "detail_id": "jetro-news",
-      "message": "403 Client Error: Forbidden for url: https://www.jetro.go.jp/rss/news.xml",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
-      "consecutive_days": 9
-    },
     "rss:error:microsoft-ai": {
       "source": "rss",
       "level": "error",
       "detail_id": "microsoft-ai",
       "message": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-10",
-      "consecutive_days": 183
+      "last_seen": "2026-12-11",
+      "consecutive_days": 184
     }
   },
-  "resolved": [],
+  "resolved": [
+    {
+      "key": "rss:error:jetro-biznews",
+      "source": "rss",
+      "level": "error",
+      "detail_id": "jetro-biznews",
+      "last_seen": "2026-12-10",
+      "consecutive_days": 9,
+      "resolved_on": "2026-12-11"
+    },
+    {
+      "key": "rss:error:jetro-news",
+      "source": "rss",
+      "level": "error",
+      "detail_id": "jetro-news",
+      "last_seen": "2026-12-10",
+      "consecutive_days": 9,
+      "resolved_on": "2026-12-11"
+    }
+  ],
   "summary": {
-    "active_count": 3,
-    "resolved_count": 0,
+    "active_count": 1,
+    "resolved_count": 2,
     "active_by_level": {
-      "error": 3
+      "error": 1
     },
     "active_by_source": {
-      "rss": 3
+      "rss": 1
     }
   }
 }
