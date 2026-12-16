@@ -12,30 +12,15 @@
         "source_id": "microsoft-ai",
         "error": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/"
       }
-    },
-    {
-      "key": "wikipedia:warning:Artificial_intelligence",
-      "date": "2026-12-16",
-      "source": "wikipedia",
-      "level": "warning",
-      "detail_id": "Artificial_intelligence",
-      "message": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/all-agents/Artificial_intelligence/daily/20261215/20261215",
-      "raw": {
-        "title": "Artificial_intelligence",
-        "observed_date": "2026-12-15",
-        "warning": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/all-agents/Artificial_intelligence/daily/20261215/20261215"
-      }
     }
   ],
   "summary": {
-    "entry_count": 2,
+    "entry_count": 1,
     "by_level": {
-      "error": 1,
-      "warning": 1
+      "error": 1
     },
     "by_source": {
-      "rss": 1,
-      "wikipedia": 1
+      "rss": 1
     },
     "continuous_failures": [
       {
@@ -46,7 +31,7 @@
         "message": "410 Client Error: Gone for url: https://blogs.microsoft.com/ai/feed/",
         "first_seen": "2026-06-11",
         "last_seen": "2026-12-16",
-        "consecutive_days": 188
+        "consecutive_days": 189
       }
     ]
   }
