@@ -1,0 +1,1143 @@
+{
+  "source": "polymarket",
+  "run_date": "2026-12-17",
+  "snapshot_at": "2026-12-17T10:49:02.954616+09:00",
+  "items": [
+    {
+      "market_id": "701539",
+      "title": "Will Ethereum reach $10,000 by December 31, 2026?",
+      "slug": "will-ethereum-reach-10000-by-december-31-2026",
+      "url": "https://polymarket.com/event/will-ethereum-reach-10000-by-december-31-2026",
+      "category": null,
+      "volume": 997830.001668,
+      "liquidity": 291761.171126194,
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0005
+        },
+        {
+          "name": "No",
+          "price": 0.9995
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 8.6,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Ethereum"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "3358978",
+      "title": "Will Nvidia’s market capitalization be between $5.50T and $6.00T at the end of 2026?",
+      "slug": "will-nvidias-market-capitalization-be-between-5pt00t-and-5pt50t-at-the-end-of-2026-1785882876113",
+      "url": "https://polymarket.com/event/will-nvidias-market-capitalization-be-between-5pt00t-and-5pt50t-at-the-end-of-2026-1785882876113",
+      "category": null,
+      "volume": 98768.498714,
+      "liquidity": 57315.717344006,
+      "end_date": "2026-12-31T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0025
+        },
+        {
+          "name": "No",
+          "price": 0.9975
+        }
+      ],
+      "tags": [
+        "semiconductor"
+      ],
+      "relevance": {
+        "score": 7.588,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Nvidia"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "semiconductor"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2468460",
+      "title": "Will Ethereum dip to $600 by December 31, 2026?",
+      "slug": "will-ethereum-dip-to-600-by-december-31-2026-from-june-8",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-600-by-december-31-2026-from-june-8",
+      "category": null,
+      "volume": 97281.960465,
+      "liquidity": 73512.236905,
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0105
+        },
+        {
+          "name": "No",
+          "price": 0.9895
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 7.573,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Ethereum"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7707953",
+      "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+      "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting",
+      "category": null,
+      "volume": 9950.16626,
+      "liquidity": 69683.97273476,
+      "end_date": "2027-06-09T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.115
+        },
+        {
+          "name": "No",
+          "price": 0.885
+        }
+      ],
+      "tags": [
+        "economy"
+      ],
+      "relevance": {
+        "score": 7.05,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "interest rates",
+          "Fed"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "economy"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7737768",
+      "title": "Will 1 Fed rate cut happen in 2027?",
+      "slug": "will-1-fed-rate-cut-happen-in-2027",
+      "url": "https://polymarket.com/event/will-1-fed-rate-cut-happen-in-2027",
+      "category": null,
+      "volume": 9875.766232,
+      "liquidity": 74130.9749,
+      "end_date": "2028-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.155
+        },
+        {
+          "name": "No",
+          "price": 0.845
+        }
+      ],
+      "tags": [
+        "economy"
+      ],
+      "relevance": {
+        "score": 7.049,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "rate cut",
+          "Fed"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "economy"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2299987",
+      "title": "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?",
+      "slug": "will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
+      "url": "https://polymarket.com/event/will-openais-valuation-hit-high-1pt75t-by-december-31-882-628",
+      "category": null,
+      "volume": 98984.939165,
+      "liquidity": 5804.40698,
+      "end_date": "2027-01-05T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0075
+        },
+        {
+          "name": "No",
+          "price": 0.9925
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 6.706,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "OpenAI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7704686",
+      "title": "Will Ethereum reach $2,000 by December 31, 2026?",
+      "slug": "will-ethereum-reach-2000-by-december-31-2026-from-december-9",
+      "url": "https://polymarket.com/event/will-ethereum-reach-2000-by-december-31-2026-from-december-9",
+      "category": null,
+      "volume": 9850.821752,
+      "liquidity": 65279.10119,
+      "end_date": "2027-01-01T05:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.023
+        },
+        {
+          "name": "No",
+          "price": 0.977
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 6.699,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Ethereum"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "4853272",
+      "title": "Will the U.S. tariff rate on China be less than 5% on December 31?",
+      "slug": "will-the-us-tariff-rate-on-china-be-less-than-5-on-december-31-2026",
+      "url": "https://polymarket.com/event/will-the-us-tariff-rate-on-china-be-less-than-5-on-december-31-2026",
+      "category": null,
+      "volume": 9880.801275,
+      "liquidity": 8517.45121,
+      "end_date": "2026-12-31T00:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.02
+        },
+        {
+          "name": "No",
+          "price": 0.98
+        }
+      ],
+      "tags": [
+        "geopolitics",
+        "inflation"
+      ],
+      "relevance": {
+        "score": 6.469,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "tariff",
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics",
+          "inflation"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7819087",
+      "title": "Will the price of Ethereum be above $1,000 on December 21?",
+      "slug": "ethereum-above-1000-on-december-21-2026",
+      "url": "https://polymarket.com/event/ethereum-above-1000-on-december-21-2026",
+      "category": null,
+      "volume": 9763.620498,
+      "liquidity": 21619.81289,
+      "end_date": "2026-12-21T17:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.981
+        },
+        {
+          "name": "No",
+          "price": 0.019
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 6.13,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Ethereum"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7727044",
+      "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 17?",
+      "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-17-2026",
+      "url": "https://polymarket.com/event/will-the-price-of-ethereum-be-between-1400-1500-on-december-17-2026",
+      "category": null,
+      "volume": 9971.187252,
+      "liquidity": 19559.1867,
+      "end_date": "2026-12-17T17:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.395
+        },
+        {
+          "name": "No",
+          "price": 0.605
+        }
+      ],
+      "tags": [
+        "crypto"
+      ],
+      "relevance": {
+        "score": 6.091,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Ethereum"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "crypto"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "6530624",
+      "title": "Will Anthropic have the #1 AI model at the end of January 2027?",
+      "slug": "will-anthropic-have-the-1-ai-model-at-the-end-of-january-2027",
+      "url": "https://polymarket.com/event/will-anthropic-have-the-1-ai-model-at-the-end-of-january-2027",
+      "category": null,
+      "volume": 9815.434477,
+      "liquidity": 1586.1693,
+      "end_date": "2027-02-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.165
+        },
+        {
+          "name": "No",
+          "price": 0.835
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 6.08,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI",
+          "Anthropic"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7404163",
+      "title": "Will Li Qiang be a member of China’s 21st Politburo Standing Committee?",
+      "slug": "will-li-qiang-be-a-member-of-chinas-21st-politburo-standing-committee",
+      "url": "https://polymarket.com/event/will-li-qiang-be-a-member-of-chinas-21st-politburo-standing-committee",
+      "category": null,
+      "volume": 9885.017916,
+      "liquidity": 14567.7876,
+      "end_date": "2028-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.825
+        },
+        {
+          "name": "No",
+          "price": 0.175
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 5.99,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7404322",
+      "title": "Military action against Saudi Oil Pipeline (East-West) by December 15?",
+      "slug": "military-action-against-saudi-oil-pipeline-east-west-by-december-15-20261127",
+      "url": "https://polymarket.com/event/military-action-against-saudi-oil-pipeline-east-west-by-december-15-20261127",
+      "category": null,
+      "volume": 9818.112731,
+      "liquidity": 10002.57987,
+      "end_date": "2026-12-16T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0245
+        },
+        {
+          "name": "No",
+          "price": 0.9755
+        }
+      ],
+      "tags": [
+        "energy"
+      ],
+      "relevance": {
+        "score": 5.898,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "oil"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "energy"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "3365660",
+      "title": "Will fewer than 5 tropical cyclones make landfall in China during 2026?",
+      "slug": "will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "url": "https://polymarket.com/event/will-fewer-than-5-typhoons-make-landfall-in-china-during-the-2026-typhoon-season-20260805174356039",
+      "category": null,
+      "volume": 9827.695406,
+      "liquidity": 3484.24765,
+      "end_date": "2027-06-30T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.004
+        },
+        {
+          "name": "No",
+          "price": 0.996
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 5.768,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "China"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1370551",
+      "title": "Will any AI model reach a Chatbot Arena score of at least 1700 by December 31?",
+      "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1700-by-december-31-882-722-465",
+      "url": "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1700-by-december-31-882-722-465",
+      "category": null,
+      "volume": 9841.680644,
+      "liquidity": 3148.32454,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.014
+        },
+        {
+          "name": "No",
+          "price": 0.986
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.761,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1353328",
+      "title": "Will Mexico’s 2026 Annual Inflation be at least 5.50%?",
+      "slug": "will-mexicos-2026-annual-inflation-be-at-least-5pt50",
+      "url": "https://polymarket.com/event/will-mexicos-2026-annual-inflation-be-at-least-5pt50",
+      "category": null,
+      "volume": 9791.062871,
+      "liquidity": 2621.4318,
+      "end_date": "2027-01-09T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0015
+        },
+        {
+          "name": "No",
+          "price": 0.9985
+        }
+      ],
+      "tags": [
+        "inflation"
+      ],
+      "relevance": {
+        "score": 5.75,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "inflation"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "inflation"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "676843",
+      "title": "Will OpenAI launch a token before 2027?",
+      "slug": "will-openai-launch-a-token-before-2027",
+      "url": "https://polymarket.com/event/will-openai-launch-a-token-before-2027",
+      "category": null,
+      "volume": 9913.454333000001,
+      "liquidity": 1744.47719,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0125
+        },
+        {
+          "name": "No",
+          "price": 0.9875
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.734,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "OpenAI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1370549",
+      "title": "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?",
+      "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
+      "url": "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419",
+      "category": null,
+      "volume": 9940.202007,
+      "liquidity": 1675.22254,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.012
+        },
+        {
+          "name": "No",
+          "price": 0.988
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.733,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "AI"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5076064",
+      "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?",
+      "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540",
+      "url": "https://polymarket.com/event/will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540",
+      "category": null,
+      "volume": 9854.093506,
+      "liquidity": 445.7527,
+      "end_date": "2027-07-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.255
+        },
+        {
+          "name": "No",
+          "price": 0.745
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.707,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Claude"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5076049",
+      "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1530 by June 30, 2027?",
+      "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1530",
+      "url": "https://polymarket.com/event/will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1530",
+      "category": null,
+      "volume": 9941.875283,
+      "liquidity": 124.2092,
+      "end_date": "2027-07-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.34
+        },
+        {
+          "name": "No",
+          "price": 0.66
+        }
+      ],
+      "tags": [
+        "ai"
+      ],
+      "relevance": {
+        "score": 5.702,
+        "reasons": [
+          "watchlist_keyword",
+          "strategy_tag"
+        ],
+        "matched_keywords": [
+          "Claude"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "ai"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2324606",
+      "title": "Will Oura's market cap be between $10B and $12.5B at market close on IPO day?",
+      "slug": "will-ouras-market-cap-be-between-10b-and-12pt5b-at-market-close-on-ipo-day",
+      "url": "https://polymarket.com/event/will-ouras-market-cap-be-between-10b-and-12pt5b-at-market-close-on-ipo-day",
+      "category": null,
+      "volume": 98141.451893,
+      "liquidity": 6003.72363,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0025
+        },
+        {
+          "name": "No",
+          "price": 0.9975
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 4.951,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "IPO"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "7715956",
+      "title": "Will Anthropic (ANT) guide 2027 revenue above $140B?",
+      "slug": "anthropic-2027-revenue-guidance-above-140b",
+      "url": "https://polymarket.com/event/anthropic-2027-revenue-guidance-above-140b",
+      "category": null,
+      "volume": 9960.676261,
+      "liquidity": 10036.0485,
+      "end_date": "2027-05-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.195
+        },
+        {
+          "name": "No",
+          "price": 0.805
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 4.15,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "Anthropic"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2698825",
+      "title": "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?",
+      "slug": "will-discord-not-ipo-by-december-31-2027-20260626185933226",
+      "url": "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226",
+      "category": null,
+      "volume": 9813.883136,
+      "liquidity": 7710.91906,
+      "end_date": "2028-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.018
+        },
+        {
+          "name": "No",
+          "price": 0.982
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 4.102,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "IPO"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "3359141",
+      "title": "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?",
+      "slug": "will-apples-market-capitalization-be-between-5pt50t-and-6pt00t-at-the-end-of-2026-1785882876128",
+      "url": "https://polymarket.com/event/will-apples-market-capitalization-be-between-5pt50t-and-6pt00t-at-the-end-of-2026-1785882876128",
+      "category": null,
+      "volume": 9905.906097,
+      "liquidity": 2613.55184,
+      "end_date": "2026-12-31T23:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0405
+        },
+        {
+          "name": "No",
+          "price": 0.9595
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 4.001,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "Apple"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1215431",
+      "title": "Will UK annual GDP growth in 2026 be between 2% and 3%?",
+      "slug": "will-uk-annual-gdp-growth-in-2026-be-between-2-and-3",
+      "url": "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3",
+      "category": null,
+      "volume": 9880.186267,
+      "liquidity": 1730.70301,
+      "end_date": "2027-02-12T00:00:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0165
+        },
+        {
+          "name": "No",
+          "price": 0.9835
+        }
+      ],
+      "tags": [
+        "marketing"
+      ],
+      "relevance": {
+        "score": 3.983,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "GDP"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "1294672",
+      "title": "Will Canada have the highest unemployment rate since 2016 this year?",
+      "slug": "will-canada-have-the-highest-unemployment-rate-since-2016-this-year",
+      "url": "https://polymarket.com/event/will-canada-have-the-highest-unemployment-rate-since-2016-this-year",
+      "category": null,
+      "volume": 9846.212372,
+      "liquidity": 1214.20218,
+      "end_date": "2027-02-16T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0515
+        },
+        {
+          "name": "No",
+          "price": 0.9485
+        }
+      ],
+      "tags": [],
+      "relevance": {
+        "score": 3.973,
+        "reasons": [
+          "watchlist_keyword"
+        ],
+        "matched_keywords": [
+          "unemployment"
+        ],
+        "excluded_keywords": [],
+        "strategy_tags": [],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2676529",
+      "title": "Will Russia capture Mala Tokmachka by December 31, 2026?",
+      "slug": "will-russia-capture-mala-tokmachka-by-december-31-2026",
+      "url": "https://polymarket.com/event/will-russia-capture-mala-tokmachka-by-december-31-2026",
+      "category": null,
+      "volume": 98357.640422,
+      "liquidity": 11077.1638805,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.053
+        },
+        {
+          "name": "No",
+          "price": 0.947
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.955,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "5605529",
+      "title": "Will Russia capture Orikhiv by March 31, 2027?",
+      "slug": "will-russia-capture-orikhiv-by-march-31-2027",
+      "url": "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027",
+      "category": null,
+      "volume": 99449.381656,
+      "liquidity": 3405.5072,
+      "end_date": "2027-04-01T03:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.145
+        },
+        {
+          "name": "No",
+          "price": 0.855
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.813,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    },
+    {
+      "market_id": "2677097",
+      "title": "Will Russia capture all of Drobysheve by December 31?",
+      "slug": "will-russia-capture-all-of-drobysheve-by-december-31",
+      "url": "https://polymarket.com/event/will-russia-capture-all-of-drobysheve-by-december-31",
+      "category": null,
+      "volume": 98713.486252,
+      "liquidity": 3603.47119,
+      "end_date": "2027-01-01T04:59:00Z",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.02
+        },
+        {
+          "name": "No",
+          "price": 0.98
+        }
+      ],
+      "tags": [
+        "geopolitics"
+      ],
+      "relevance": {
+        "score": 2.809,
+        "reasons": [
+          "strategy_tag"
+        ],
+        "matched_keywords": [],
+        "excluded_keywords": [],
+        "strategy_tags": [
+          "geopolitics"
+        ],
+        "high_volume_fallback": false
+      }
+    }
+  ],
+  "meta": {
+    "market_count": 29,
+    "fetched_market_count": 500,
+    "target_count": 60,
+    "errors": [],
+    "warnings": []
+  }
+}
